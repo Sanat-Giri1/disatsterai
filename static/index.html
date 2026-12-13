@@ -871,874 +871,637 @@ if (!SR) {
 </body>
 </html>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DisasterAssist Nepal</title>
-
-<style>
-:root {
-  --navy: #082b59;
-  --blue: #1768b5;
-  --red: #d71935;
-  --text: #10294d;
-  --glass: rgba(255,255,255,.91);
-}
-
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  height: 100vh;
-  height: 100dvh;
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  font-family: "Segoe UI", Arial, sans-serif;
-  color: var(--text);
-  background: #dceaf5;
-  position: relative;
-}
-
-/* HIMALAYAN BACKGROUND */
-
-.scene {
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-
-  background-image:
-    linear-gradient(
-      rgba(255,255,255,.12),
-      rgba(255,255,255,.18)
-    ),
-    url("/static/assets/nepal-himalaya-background.png");
-
-  background-position: center center;
-  background-size: cover;
-  background-repeat: no-repeat;
-
-  image-rendering: auto;
-  filter: none;
-}
-
-/* HEADER */
-
-header {
-  z-index: 2;
-  height: 100px;
-  min-height: 100px;
-  padding: 5px 35px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-  color: white;
-  background: linear-gradient(100deg,#061f45,#0b477f);
-  box-shadow: 0 5px 20px #001c3c55;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.brand-icon {
-  font-size: 40px;
-}
-
-.header-logo {
-  width: 100px;
-  height: 100px;
-  object-fit: contain;
-  background: white;
-  border-radius: 50%;
-  padding: 3px;
-  box-shadow: 0 3px 10px #0004;
-  flex-shrink: 0;
-}
-
-h1 {
-  margin: 0;
-  font-size: clamp(20px,3vw,30px);
-  font-weight: 800;
-  letter-spacing: -.5px;
-}
-
-h1 span {
-  color: #ff4055;
-}
-
-header p {
-  margin: 4px 0 0;
-  font-size: 12px;
-  color: #dbeafa;
-  font-style: italic;
-}
-
-.emergency {
-  font-size: 20px;
-  font-weight: 650;
-  text-align: right;
-}
-
-/* CHAT AREA */
-
-main {
-  z-index: 1;
-  flex: 1;
-  min-height: 0;
-  overflow-y: auto;
-  width: min(100%,1000px);
-  margin: auto;
-  padding: 25px 20px;
-  scroll-behavior: smooth;
-}
-
-.msg {
-  display: flex;
-  align-items: flex-end;
-  gap: 12px;
-  margin: 16px 0;
-}
-
-.msg.user {
-  justify-content: flex-end;
-}
-
-.avatar {
-  width: 42px;
-  height: 42px;
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: linear-gradient(140deg,#1768b5,#082b59);
-  color: white;
-  font-size: 20px;
-  border: 2px solid white;
-  box-shadow: 0 4px 12px #001e4650;
-}
-
-.bubble {
-  max-width: 85%;
-  padding: 16px 20px;
-  line-height: 1.65;
-  font-size: 15px;
-  border-radius: 20px;
-  background: var(--glass);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  box-shadow: 0 8px 25px #092e5a22;
-  border: 1px solid #ffffffa8;
-  overflow-wrap: anywhere;
-}
-
-.msg.bot .bubble {
-  border-bottom-left-radius: 5px;
-}
-
-.msg.user .bubble {
-  background: linear-gradient(135deg,#12518f,#082e60);
-  color: white;
-  border-bottom-right-radius: 5px;
-}
-
-.bubble a {
-  color: #075db5;
-  font-weight: bold;
-}
-
-/* SUGGESTED QUESTIONS */
-
-.chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 9px;
-  margin: 15px 0 10px 54px;
-}
-
-.chip {
-  border: 1px solid white;
-  background: #ffffffed;
-  color: #12345f;
-  padding: 9px 14px;
-  border-radius: 25px;
-  font-size: 12px;
-  cursor: pointer;
-  box-shadow: 0 3px 10px #092e5a22;
-}
-
-.chip:hover {
-  color: #d71935;
-  border-color: #d71935;
-}
-
-/* INPUT AREA */
-
-footer {
-  z-index: 2;
-  padding: 12px 18px 10px;
-}
-
-.composer {
-  max-width: 950px;
-  margin: auto;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 7px 8px 7px 20px;
-  border-radius: 40px;
-  background: #ffffffed;
-  border: 2px solid white;
-  box-shadow: 0 8px 25px #001e4650;
-  backdrop-filter: blur(12px);
-}
-
-input[type="text"] {
-  flex: 1;
-  min-width: 0;
-  border: none;
-  outline: none;
-  padding: 12px 5px;
-  font-size: 15px;
-  background: transparent;
-}
-
-button.ic {
-  border: none;
-  border-radius: 30px;
-  padding: 11px 19px;
-  background: var(--red);
-  color: white;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-button.ic:hover {
-  background: #a51f1f;
-}
-
-button.ic.alt {
-  background: #e7f1fc;
-  color: #174c82;
-  font-size: 18px;
-  padding: 10px 13px;
-}
-
-button:disabled {
-  opacity: .4;
-  cursor: not-allowed;
-}
-
-.rec {
-  animation: pulse 1s infinite;
-}
-
-@keyframes pulse {
-  50% {
-    opacity: .5;
-  }
-}
-
-/* OPTIONS */
-
-.opts {
-  max-width: 950px;
-  margin: 9px auto 0;
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  color: white;
-  font-size: 12px;
-  text-shadow: 0 1px 4px #001e46;
-}
-
-.opts label {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-
-/* SCHOOL FOOTER */
-
-.brand-strip {
-  z-index: 2;
-  min-height: 75px;
-  padding: 10px 25px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 15px;
-  color: white;
-  background: linear-gradient(100deg,#061f45,#0b477f);
-  border-top: 1px solid #ffffff55;
-}
-
-.school-logo {
-  height: 80px;
-  width: 100px;
-  object-fit: contain;
-  border-radius: 50%;
-  background: white;
-  padding: 3px;
-}
-
-.school-name {
-  font-size: 15px;
-  font-weight: 800;
-}
-
-.school-name small {
-  display: block;
-  font-size: 10px;
-  font-weight: normal;
-  color: #d4e6fa;
-}
-
-.credit {
-  border-left: 1px solid #ffffff66;
-  padding-left: 20px;
-  font-size: 13px;
-  font-style: italic;
-}
-
-.typing {
-  color: #536985;
-  font-style: italic;
-}
-
-/* MOBILE RESPONSIVENESS */
-
-@media(max-width:650px) {
-
-  header {
-    padding: 12px 15px;
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  .brand-icon {
-    font-size: 32px;
-  }
-
-  .header-logo {
-    width: 45px;
-    height: 45px;
-  }
-
-  .emergency {
-    text-align: left;
-    font-size: 11px;
-  }
-
-  main {
-    padding: 12px;
-  }
-
-  .bubble {
-    max-width: 92%;
-    padding: 12px 14px;
-    font-size: 13px;
-  }
-
-  .chips {
-    margin-left: 0;
-  }
-
-  footer {
-    padding: 8px;
-  }
-
-  .composer {
-    padding-left: 12px;
-  }
-
-  input[type="text"] {
-    font-size: 13px;
-  }
-
-  button.ic {
-    padding: 10px 12px;
-  }
-
-  .brand-strip {
-    gap: 8px;
-    padding: 10px 5px;
-    flex-wrap: wrap;
-    min-height: 65px;
-  }
-
-  .school-logo {
-    height: 38px;
-    width: 38px;
-  }
-
-  .school-name {
-    font-size: 11px;
-  }
-
-  .credit {
-    font-size: 10px;
-    padding-left: 8px;
-  }
-}
-</style>
-</head>
-
-<body>
-
-<!-- HIMALAYAN BACKGROUND -->
-
-<div class="scene" aria-hidden="true"></div>
-
-<!-- HEADER -->
-
-<header>
-  <div class="brand">
-
-    <img
-      src="/static/assets/sg.png"
-      alt="Bishwa Gyan Pathshala Logo"
-      class="header-logo"
-    >
-
-    <div>
-      <h1>DisasterAssist <span>Nepal</span></h1>
-      <p>AI-Powered Disaster Information &amp; Assistance</p>
-    </div>
-
-  </div>
-
-  <div class="emergency">
-    ⚠️ Emergency: NDRRMA :1149  Police : 100
-    Fire :101 Ambulance :102
-  </div>
-</header>
-
-<!-- CHAT AREA -->
-
-<main id="chat">
-
-  <div class="msg bot intro">
-
-    <div class="avatar">🛡️</div>
-
-    <div class="bubble">
-
-      <strong>Namaste!</strong> Welcome to DisasterAssist Nepal.
-
-      <br><br>
-
-      Ask me about disasters, hazards, preparedness, recovery and general knowledge.
-
-      <br><br>
-
-      I do not have live warnings. Check
-
-      <a
-        href="https://hydrology.gov.np"
-        target="_blank"
-        rel="noopener"
-      >
-        hydrology.gov.np
-      </a>
-
-      and
-
-      <a
-        href="https://bipad.gov.np"
-        target="_blank"
-        rel="noopener"
-      >
-        bipad.gov.np
-      </a>
-
-      for current alerts.
-
-    </div>
-
-  </div>
-
-  <div class="chips" id="chips"></div>
-
-</main>
-
-<!-- MESSAGE INPUT -->
-
-<footer>
-
-  <div class="composer">
-
-    <input
-      type="text"
-      id="q"
-      placeholder="Ask about disasters in Nepal..."
-      autocomplete="off"
-    >
-
-    <button
-      class="ic alt"
-      id="mic"
-      title="Speak"
-      aria-label="Voice input"
-    >
-      🎤
-    </button>
-
-    <button class="ic" id="send">
-      Send ➤
-    </button>
-
-  </div>
-
-  <div class="opts">
-
-    <label>
-      <input type="checkbox" id="tts">
-      Read answers aloud
-    </label>
-
-    <button class="chip" id="clear">
-      Clear chat
-    </button>
-
-  </div>
-
-</footer>
-
-<!-- SCHOOL FOOTER -->
-
-<div class="brand-strip">
-
-  <img
-    class="school-logo"
-    src="/static/assets/bishwa-gyan-pathshala-logo.webp"
-    alt="Bishwa Gyan Pathshala Logo"
-  >
-
-  <div class="school-name">
-    <small>A school for Quality education</small>
-    Bishwa Gyan Pathshala
-  </div>
-
-  <div class="credit">
-    As developed by students of Bishwa Gyan Pathshala
-  </div>
-
-</div>
-
-<!-- JAVASCRIPT -->
-
-<script>
-
-const chat = document.getElementById("chat");
-const q = document.getElementById("q");
-const tts = document.getElementById("tts");
-const chips = document.getElementById("chips");
-const mic = document.getElementById("mic");
-const send = document.getElementById("send");
-
-let history = [];
-let isSending = false;
-
-/* SUGGESTED QUESTIONS */
-
-const examples = [
-  "What caused the 2015 Nepal earthquake?",
-  "What should I do during an earthquake?",
-  "What is a GLOF?",
-  "Who won the 2014 FIFA World Cup?",
-  "What is the capital of Nepal?"
-];
-
-examples.forEach(t => {
-
-  const b = document.createElement("button");
-
-  b.className = "chip";
-  b.textContent = t;
-
-  b.onclick = () => ask(t);
-
-  chips.appendChild(b);
-
-});
 
-/* HTML ESCAPING */
 
-function esc(s) {
 
-  return String(s).replace(/[&<>"']/g, c => ({
-    "&": "&amp;",
-    "<": "&lt;",
-    ">": "&gt;",
-    '"': "&quot;",
-    "'": "&#39;"
-  })[c]);
 
-}
 
-/* BASIC TEXT FORMATTING */
 
-function fmt(s) {
 
-  return esc(s)
-    .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
-    .replace(/^[-*] /gm, "• ")
-    .replace(/^#+ ?/gm, "")
-    .replace(/\n/g, "<br>");
 
-}
 
-/* ADD CHAT MESSAGE */
 
-function add(role, html) {
 
-  const m = document.createElement("div");
 
-  m.className = "msg " + role;
 
-  if (role === "bot") {
 
-    const av = document.createElement("div");
 
-    av.className = "avatar";
-    av.textContent = "🛡️";
 
-    m.appendChild(av);
 
-  }
 
-  const b = document.createElement("div");
 
-  b.className = "bubble";
-  b.innerHTML = html;
 
-  m.appendChild(b);
 
-  chat.insertBefore(m, chips);
 
-  chat.scrollTop = chat.scrollHeight;
 
-  return b;
 
-}
 
-/* SEND QUESTION TO FASTAPI - GENERAL AI ONLY */
 
-async function ask(text) {
 
-  text = (text || q.value).trim();
 
-  if (!text || isSending) return;
 
-  isSending = true;
-  send.disabled = true;
 
-  q.value = "";
 
-  chips.style.display = "none";
 
-  add("user", esc(text));
 
-  const wait = add(
-    "bot",
-    '<span class="typing">Thinking...</span>'
-  );
 
-  try {
 
-    const r = await fetch("/api/chat", {
 
-      method: "POST",
 
-      headers: {
-        "Content-Type": "application/json"
-      },
 
-      body: JSON.stringify({
 
-        message: text,
 
-        history: history
 
-      })
 
-    });
 
-    const d = await r.json();
 
-    if (!r.ok) {
 
-      throw new Error(
-        d.detail || "Server error"
-      );
 
-    }
 
-    /* DISPLAY AI ANSWER */
 
-    wait.innerHTML = "<div>" + fmt(d.answer) + "</div>";
 
-    /* SAVE CONVERSATION HISTORY */
 
-    history.push(
-      {
-        role: "user",
-        content: text
-      },
-      {
-        role: "assistant",
-        content: d.answer
-      }
-    );
 
-    /* KEEP ONLY RECENT HISTORY */
 
-    history = history.slice(-6);
 
-    /* READ ANSWER ALOUD */
 
-    if (tts.checked) {
 
-      speak(d.answer);
 
-    }
 
-  } catch(e) {
 
-    wait.textContent = "Sorry — " + e.message;
 
-  } finally {
 
-    isSending = false;
-    send.disabled = false;
 
-    q.focus();
 
-    chat.scrollTop = chat.scrollHeight;
 
-  }
 
-}
 
-/* TEXT TO SPEECH */
 
-function speak(t) {
 
-  if (!("speechSynthesis" in window)) return;
 
-  speechSynthesis.cancel();
 
-  const u = new SpeechSynthesisUtterance(
-    t.replace(/[*#\[\]]/g, "")
-  );
 
-  u.lang = "en-US";
 
-  speechSynthesis.speak(u);
 
-}
 
-/* SEND BUTTON */
 
-send.onclick = () => ask();
 
-/* ENTER KEY */
 
-q.addEventListener("keydown", e => {
 
-  if (e.key === "Enter") {
-    ask();
-  }
 
-});
 
-/* CLEAR CHAT */
 
-document.getElementById("clear").onclick = () => {
 
-  history = [];
 
-  if ("speechSynthesis" in window) {
-    speechSynthesis.cancel();
-  }
 
-  chat.querySelectorAll(".msg").forEach((m, i) => {
 
-    if (i > 0) {
-      m.remove();
-    }
 
-  });
 
-  chips.style.display = "flex";
 
-};
 
-/* VOICE INPUT */
 
-const SR = window.SpeechRecognition ||
-           window.webkitSpeechRecognition;
 
-if (!SR) {
 
-  mic.disabled = true;
-  mic.title = "Voice input needs Chrome or Edge";
 
-} else {
 
-  const rec = new SR();
 
-  rec.lang = "en-US";
-  rec.interimResults = false;
 
-  rec.onstart = () => {
-    mic.classList.add("rec");
-  };
 
-  rec.onend = () => {
-    mic.classList.remove("rec");
-  };
 
-  rec.onerror = () => {
-    mic.classList.remove("rec");
-  };
 
-  rec.onresult = e => {
 
-    const transcript = e.results[0][0].transcript;
 
-    q.value = transcript;
 
-    ask(transcript);
 
-  };
 
-  mic.onclick = () => {
 
-    try {
 
-      rec.start();
 
-    } catch (_) {
 
-      rec.stop();
 
-    }
 
-  };
 
-}
 
-</script>
 
-</body>
-</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+e.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
