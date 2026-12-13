@@ -1,0 +1,11 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+63
+8 GLOF Modelling
+Introduction 
+Detailed GLOF hazard and risk assessment is undertaken by simulating GLOF scenarios. Numerical hydrological modelling of 
+the three high priority glacial lakes was carried out using data from the field investigations and from secondary data sources.  
+A breach model was used to simulate the failure of a dam. The breach hydrograph obtained with the model is simulated 
+for flood routing in the valley downstream. The governing equations used for dam break models were the complete one-
+dimensional St. Venant equations for unsteady flow using internal boundary equations. Appropriate external boundary 
+equations were used for the upstream and downstream ends of the routing. The hydrograph was specified as an input time 
+series. Selection of breach parameters before a breach forms or in the absence of observations introduces a varying degree

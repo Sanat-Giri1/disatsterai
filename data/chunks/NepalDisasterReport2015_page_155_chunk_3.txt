@@ -1,0 +1,19 @@
+forecast are updated; the forecasts improved 
+significantly for the first 24 hours, after which 
+the predictions deteriorate. these results 
+are based on a initial development of the 
+model and is now being updated with cross 
+sections and additional ground information, 
+which is expected to significantly improve 
+the model performance. iCiMoD is 
+working to improve the regional model and 
+supporting DHM to customize the model 
+over Nepal for improved flood forecasting. 
+With further improvement, the regional 
+flood outlook is expected to support national 
+hydrometeorological services in providing 
+better forecasts, preparing timely flood 
+bulletins, and increasing the forecast lead 
+time for timely action by decision makers.
+Figure 6 Regional flood outlook system
+NepAl DisAster report 2015 125

@@ -1,0 +1,12 @@
+slope of hills, but not necessarily in a 
+cirque.
+Other glacial lakes O Lakes formed in a glaciated valley, 
+and fed by glacial melt, but damming 
+material not directly part of the glacial 
+process
+O(l) Debris-dammed	lake Lake formed by dam following a debris fall, rock 
+avalanche, or landslide in a glacial valley and fed by 
+glacial melt
+O(a) Artificial	lake Lake formed by a man-made dam in a glacial valley and 
+fed by glacial melt
+O(o) Other lakes fed by glacial melt

@@ -1,0 +1,3 @@
+Landsat ETM+ (Oct 2001, Nov 2005), ALOS PRISM (2006), AVNIR-2 (Nov 2007, Nov 2008, and Mar 2009),  
+Field Survey (WECS 1992, DHM 1997, GEN 2002 and ICIMOD 2009), and EO1_ALI (USGS) Oct 2010)
+17	March	2009,	AVNIR-2			 May	2009,	Field	Survey	ICIMOD	 4	October	2010,	EO1_ALI	(USGS)

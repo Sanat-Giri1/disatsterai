@@ -1,0 +1,25 @@
+outbursts; ii) modelling flood propagation downstream and flood mapping; and iii) downstream GLOF impact assessment. 
+Figure 8.1 gives a schematic representation of the study method.
+Figure	8.1:	Schematic representation of the methodology used for modelling GLOFs and assessing downstream impacts
+Raw GIS data
+Flood inundation map 
+downstream impact  
+assessment
+GIS 
+HEC-GeoRas
+HEC-GeoHMS
+HEC-RAS AutoCAD/ RiverCAD NWS-BREACH
+BOSS DAMBRK
+  Hydrodynamic flood routing
+Steady flow simulation
+Lake and moraine 
+information 
+Cross-section 
+generation
+Flood routing of breach  
+hydrographs
+Processed
+cross-sections
+Output
+Dam breach  
+hydrographs

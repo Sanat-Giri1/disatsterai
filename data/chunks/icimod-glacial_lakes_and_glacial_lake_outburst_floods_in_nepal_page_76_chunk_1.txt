@@ -1,0 +1,50 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+66
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+66
+Figure	8.3:	Flood attenuation at various downstream locations
+0															2														4															6															8													10													12													14												16													18												20
+Time (hrs)
+8000
+7000
+6000
+5000
+4000
+3000
+2000
+1000
+0
+Discharge (cu.m/s)
+DAM�(0�Km.)
+Sanmakharka�(0.54�Km.)
+20.47�Km
+Lamakari(39.47�Km)
+Phasimai(59.47�Km.)
+Panthali(87.27�Km,)
+DAM (0 km)
+Sanmakharka (0.54 km)
+20.47 km
+Lamakari (39.47 km)
+Phasimai (59.47 km)
+Panthali (87.27 km)
+a)	Tsho	Rolpa
+DAM,�0.0�km
+Panboche,�15.3�km
+Ghat,�36.4�km
+Hatema,�53.6�km
+Maiku,�82.7�km
+6000
+5000
+4000
+3000
+2000
+1000
+0
+Discharge (cu.m/s)
+0																2																4																6															8															10													12														14														16													18														20
+Time (hrs)
+DAM, 0.0 km
+Pangboche, 15.3 km
+Ghat, 36.4 km
+Hatema, 53.6 km
+Maiku, 82.7 km

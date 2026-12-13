@@ -1,0 +1,8 @@
+criteria. The labelling of the lakes at this step does not include categorising the vulnerability of the downstream areas. 
+The next step involves ranking of the potentially dangerous lakes and setting of priorities for further detailed investigation. For 
+this, the physical condition of a lake related to its stability is assessed by taking into consideration its area, the characteristics 
+of the associated glacier, any changes in boundary conditions, and the stability of the surrounding terrain. Downstream 
+socioeconomic parameters must also be obtained (Figure 1.1). 
+Socioeconomic parameters include settlements, the number and type of bridges and roads, number and capacity of 
+hydropower projects and the distances to these, the area of agricultural land, location of other important infrastructure, and 
+any other activities of economic value. Repeated observation from low-flying aircraft is a rapid reconnaissance tool which

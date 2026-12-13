@@ -1,0 +1,9 @@
+(such as a rockfall or GLOF); its spatial distribution (sometimes referred to as hazard disposition) is the ‘susceptibility’. Threat 
+therefore describes the process and magnitude of a dangerous event (JTC1 2004).
+Magnitude is usually approached by geophysical investigation: in the case of a GLOF event, it is the volume of water that 
+is likely to be released under the defined worst-case scenario, its rate of release, and the extent to which it may destabilise 
+slopes downstream.
+Frequency is an important element in the equation. It is especially difficult to estimate frequency. The number of previous 
+events, if large, will assist in statistical evaluation of the probability of such events in future. In the case of GLOFs, however, 
+very few have ever occurred, either in Nepal or in the neighbouring mountains of Tibet AR (China), and repeat discharge 
+from a single source is particularly rare. Often, once a moraine-dammed lake has burst, the process dismantles the end

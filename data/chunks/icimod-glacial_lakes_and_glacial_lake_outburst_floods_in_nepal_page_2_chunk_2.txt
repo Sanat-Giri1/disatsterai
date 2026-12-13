@@ -1,0 +1,20 @@
+This report was prepared by the following team:
+•	 Pradeep	K	Mool,	ICIMOD
+•	 Pravin	R	Maskey,	Ministry	of	Irrigation,	Government	of	Nepal
+•	 Achyuta	Koirala,	ICIMOD
+•	 Sharad	P	Joshi,	ICIMOD
+•	 Wu	Lizong,	CAREERI
+•	 Arun	B	Shrestha,	ICIMOD
+•	 Mats	Eriksson,	ICIMOD
+•	 Binod	Gurung,	ICIMOD
+•	 Bijaya	Pokharel,	Department	of	Hydrology	and	Meteorology,	Government	of	Nepal
+•	 Narendra	R	Khanal,	Department	of	Geography,	Tribhuvan	University
+•	 Suman	Panthi,	Department	of	Geology,	Tribhuvan	University
+•	 Tirtha	Adhikari,	Department	of	Hydrology	and	Meteorology,	Tribhuvan	University
+•	 Rijan	B	Kayastha,	Kathmandu	University	
+•	 Pawan	Ghimire,	Geographic	Information	Systems	and	Integrated	Development	Center
+•	 Rajesh	Thapa,	ICIMOD
+•	 Basanta	Shrestha,	Nepal	Electricity	Authority
+•	 Sanjeev	Shrestha,	Nepal	Electricity	Authority
+•	 Rajendra	B	Shrestha,	ICIMOD
+Substantive	input	was	received	from	Professor	Jack	D	Ives,	Carleton	University,	Ottawa,	Canada	who	reviewed

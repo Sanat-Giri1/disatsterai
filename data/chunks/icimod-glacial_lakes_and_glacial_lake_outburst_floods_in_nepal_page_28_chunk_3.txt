@@ -1,0 +1,13 @@
+one-third of the total area of the basin.
+Mapping Glaciers
+The methodology used for mapping Nepal’s glaciers follows the recommendations developed for the World Glacier Inventory 
+(WGI) by Müller et al. (1977) at the Temporary Technical Secretariat (TTS), Swiss Federal Institute of Technology (ETH), 
+Zurich. 
+The attributes of glaciers used in mapping are as follows:
+1. Unique identifier (basin and sub-basin name, glacier name, latitude, longitude, and highest, lowest, and mean elevations)
+2. Physical parameters (area, length, and orientation of glacier) 
+3. Glacier type (class) 
+4. Source of database and date 
+ICIMOD’s first glacier inventory covered a wide temporal range due to the limited data sources available at the time. This 
+placed restrictions on its value for detailed analysis. 
+Ideally, glacier information should be compiled from a single source over a narrow temporal range. This opportunity was

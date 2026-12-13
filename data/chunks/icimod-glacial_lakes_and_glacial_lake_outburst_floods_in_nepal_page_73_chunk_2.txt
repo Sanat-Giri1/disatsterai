@@ -1,0 +1,9 @@
+series. Selection of breach parameters before a breach forms or in the absence of observations introduces a varying degree 
+of uncertainty in the downstream flooding result of the dam break flood forecasting (DAMBRK) model. Errors in breach 
+description and in the resulting peak outflow rate are damped out, however, as the flood wave advances. 
+Modelling Objective and Approach
+The main objective of GLOF modelling was to simulate moraine dam failure of the high priority lakes and assess potential 
+GLOF impacts downstream. The specific objectives were i) to develop a glacial lake breach model, ii) to develop a model 
+of flood propagation in the valley downstream, iii) to develop a model of inundation in the river valley, iv) to forecast flood 
+arrival time and velocity of flow, and v) to assess downstream GLOF impact. The study was in three stages: i) modelling 
+outbursts; ii) modelling flood propagation downstream and flood mapping; and iii) downstream GLOF impact assessment.

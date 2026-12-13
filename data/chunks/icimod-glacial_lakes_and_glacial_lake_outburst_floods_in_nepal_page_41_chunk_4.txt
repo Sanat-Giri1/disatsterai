@@ -1,0 +1,13 @@
+capacity of the lake and the probability for overtopping; the presence of hanging glacier and/or rock falls and other triggers; 
+the stability of the end moraine dams; and the total human and economic losses likely to be incurred downstream in the event 
+of a worst-case scenario. The key physical parameters were taken from those used in the first selection, the socioeconomic 
+parameters were then added to the overall considerations to provide the final ranking. The detailed desk-based approach for 
+ranking was developed and applied to the 21 lakes identified as potentially critical (Figure 5.1). 
+Figure	5.1:		Physical and socioeconomic criteria used for ranking critical lakes
+Ranking of Glacial Lakes
+SocioeconomicsArea Distance to glacier Moraine Surroundings
+Height
+BridgesWidth Hanging glaciers
+Steepness
+Landslides Hydropower
+Settlements

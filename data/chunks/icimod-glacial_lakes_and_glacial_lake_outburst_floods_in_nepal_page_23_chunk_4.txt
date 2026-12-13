@@ -1,0 +1,8 @@
+probability of a major natural event happening, and the vulnerability, i.e., the potential casualties and/or damage. In simple 
+terms, Risk = Hazard x Vulnerability.
+Hazard is the ‘probability that a particular threat occurs within a given period of time’ and includes the temporal distribution 
+of the threat; the vulnerability is the ‘degree of loss to a given element, or set of elements within the area affected by a 
+hazard’, or to a ‘set of conditions and processes resulting from physical, social, economic, and environmental factors’ (JTC1 
+2004). Further, ‘threat’ is defined as a ‘natural phenomenon that could lead to damage, described in terms of its geometry, 
+mechanical, and other characteristics’. The threat can be an existing one (such as a creeping slope) or a potential one 
+(such as a rockfall or GLOF); its spatial distribution (sometimes referred to as hazard disposition) is the ‘susceptibility’. Threat

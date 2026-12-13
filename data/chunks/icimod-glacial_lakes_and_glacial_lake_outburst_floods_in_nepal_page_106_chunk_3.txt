@@ -1,0 +1,15 @@
+3/4/120892/1/1, Seq. No. 412. Kathmandu: WECS/JICA
+Yamada, T (1993) Glacier lakes and their outburst floods in the Nepal Himalaya. Kathmandu: WECS
+Yamada, T (1998a) Glacier lake and its outburst flood in the Nepal Himalaya. Monograph No. 1, March 1998. Nagoya: Data Centre 
+for Glacier Research, Japanese Society of Snow and Ice
+Yamada, T (1998b) ‘Monitoring of Himalayan cryosphere using satellite imagery.’ In Singh, RB; Murai, S (eds) Space informatics for 
+sustainable development, pp 125 -138. New Delhi: Oxford and IBH Publishing
+Zimmermann, M; Bichsel, M; Kienholz, H (1986) ‘Mountain hazards mapping in the Khumbu Himal, Nepal, with prototype map, scale 
+1:50,000.’ Mountain Research and Development 6(1): 29–40
+Acronyms	and	Abbreviations
+AIT Asian Institute of Technology
+BM  bench mark
+CAREERI  Cold and Arid Regions Environmental and Engineering Research Institute
+DDC district development committee
+DEM digital elevation model
+dGPS differential global positioning system

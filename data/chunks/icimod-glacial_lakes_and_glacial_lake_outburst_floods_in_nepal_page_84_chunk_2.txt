@@ -1,0 +1,9 @@
+the direct damage.
+Intangible damage refers to the negative impacts on social life which will extend well beyond the immediacy of the event. 
+Important heritage sites can be lost and environmental quality (e.g., water quality) may deteriorate. Intangible damage 
+reflects the social costs inflicted by an event which are not quantifiable, and refer to insecurity, distress, and depression, or 
+inconvenience. Assessing intangible damage in monetary values is often not possible. 
+Hence only the tangible damage that can be expressed in monetary units was calculated when assessing the potential 
+economic impact of a GLOF. The parameters used include the current purchase value of household assets -- land, crops, 
+livestock, and so on -- and the cost of replacing infrastructure. In the case of roads and hydropower plants, the national 
+average per unit cost is used; and the estimate is for the infrastructure as a whole as partial values are not easily derived, for

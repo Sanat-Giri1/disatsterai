@@ -1,0 +1,23 @@
+NepAl DisAster report 201548 NepAl DisAster report 2015 49
+Table 8: Human Deaths by Disasters by Month in 2014
+Months Epidemic Flood Landslide Thunderbolt Fire Drowning
+January 0 0 0 0 8 0
+February 0 0 0 0 3 0
+March 0 0 0 3 2 0
+April 3 0 4 5 14 0
+May 9 3 1 20 5 0
+June 0 9 16 22 2 0
+July 0 25 16 4 0 4
+August 0 69 73 2 5 2
+september 0 22 3 10 8 2
+october 0 0 0 30 12 3
+November 0 0 0 0 3 0
+December 0 0 0 0 0 0
+Total 12 128 113 96 62 11
+Source: Ministry of Home Affairs
+Figure 11 and table 8 show the number of deaths from various types of disasters and 
+months in the year 2014. From the data analysis of 2014 the highest number of human 
+casualties was by thunderbolts from April through November. While by flood and landslides 
+most casualties and injuries have been caused in July, August and september. Fire has 
+killed people almost every month except in the months of July and December. three 
+people died in october due to drowning. epidemics killed 3 and 9 people in April and May.

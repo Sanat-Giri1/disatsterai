@@ -1,0 +1,12 @@
+13 Unit	weight	(γ) kN/m3 18#	(17-20) 18#	(17-20) 18
+14 Porosity % 30#	(25-35) 30#	(25-35) 30
+15 Internal	friction	angle	(Ø) degree 35#	(30-40) 35#	(30-40) 38
+16 Cohesiveness	(c) 	kN/m3 0 0 0
+#	= value adopted in breach model
+Sources of data 
+A hydrodynamic modelling approach was applied for GLOF simulation and vulnerability assessment. Topographic 
+information about the study area determines the accuracy and reliability of the model. Spatial data such as a watershed 
+boundary, digital elevation model (DEM) of the study area, drainage network, inline structures of rivers, land use/cover, 
+settlements, infrastructure, and administrative boundaries were derived from the topographic maps of 1992 prepared by the 
+Survey Department of Nepal, and satellite images.
+The 2009 field survey provided data about the lakes including the surface area, maximum depth, and top and bottom

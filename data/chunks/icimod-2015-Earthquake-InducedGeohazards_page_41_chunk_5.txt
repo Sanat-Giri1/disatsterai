@@ -1,0 +1,9 @@
+issues involved in identifying and mapping co-seismic landslides including the quality and resolution of satellite 
+images and date of acquisition, and the approach and methods of used to map landslides (e.g., point/polygon/
+multi-tongued landslide as one unit or separate units/whether the activated gullies are mapped).
+  The NPC estimated the disaster effects from the earthquake(s) by sector at district level in its PDNA report, but 
+there is only a limited amount of information about the disaster effects from the different types of earthquake-
+induced geohazards at community, VDC, and district levels.
+  The absence of any large GLOFs following the Gorkha earthquake and aftershocks was very fortunate but 
+should not be overly interpreted as assuring a similar absence following any future large earthquake.
+  The high pent-up stresses known to exist in much of the Himalayan arc have been partly relieved over the

@@ -1,0 +1,10 @@
+vi
+The successful implementation of this project was made possible through cooperation between the World Bank and 
+ICIMOD. Financial assistance provided by the World Bank is gratefully acknowledged. Additional financial support from 
+the Swedish International Development Cooperation Agency (Sida) and from the Norwegian Ministry of Foreign Affairs for 
+some of the project activities is also gratefully acknowledged. The authors would like to express their thanks to Dr Andreas 
+Schild (ICIMOD Director General) for his continued support to this project; to Dr Madhav B Karki (ICIMOD Deputy Director 
+General); Dr Eklabya Sharma (ICIMOD Director Programme Operations); Mr Berend de Groot (former ICIMOD Director 
+Programme Operations); and Professor Hua Ouyang (ICIMOD Programme Manager Integrated Water and Hazard 
+Management) for their support and guidance throughout.
+This work benefited from collaboration with partner institutes and these are highly appreciated. We would like to express

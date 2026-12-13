@@ -1,0 +1,23 @@
+Time (hrs)
+DAM, 0.0 km
+Pangboche, 15.3 km
+Ghat, 36.4 km
+Hatema, 53.6 km
+Maiku, 82.7 km
+Rabuwa, 100.5 km
+c)	Imja	Tsho
+0															2															4																6																8														10														12													14														16													18													20
+5000
+4000
+3000
+2000
+1000
+0
+Discharge (cu.m/s)
+Time (hrs)
+b) Thulagi Lake DAM (0 km)
+Tal (20.5 km)
+Taranghe (40.64 km)
+Bajrakhutta (60.45 km)
+Dobhan (80.17 km)
+98.61 km

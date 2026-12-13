@@ -1,0 +1,9 @@
+Problems in investigating risk for GLOFs in Nepal 
+In the present report we estimate the probability as well as the magnitude of potential GLOF events. This task is fraught 
+with imponderables since the probability of a lake outburst cannot be predicted with any reasonable level of certainty. This 
+introduces another dimension of the problem, that of perception or what people who live downstream from a glacial lake 
+think about the impending threat. This is a considerable problem because, over the past twenty years or so, exaggerated 
+reporting in both the news media and the semi-scientific literature, and widespread reaction to it, have influenced this 
+perception. 
+The widespread tendency to exaggerate, even to indulge in melodrama and falsification, requires a vigorous response. 
+Nevertheless, GLOFs have occurred in the recent past, they have taken lives and destroyed property, and there is no doubt

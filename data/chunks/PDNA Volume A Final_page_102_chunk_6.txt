@@ -1,0 +1,8 @@
+20 Note the distinction between economic concepts that measure “stock” and “flow.” While GDP and GFCF are flow variables, like the estimate of economic losses, dam-
+age to assets is a measure of stock. It is accepted that aggregation of stocks and flows is problematic except for the limited goal of illustrating the total effect caused by a 
+disaster. Macro-economic analyses focus much more on the value of changes in production flows whereas the value of destroyed assets is used separately to inform financial 
+requirements for reconstruction. See PDNA Guidelines Volume B: Macroeconomic Impact of Disasters: https://gfdrr.org/sites/gfdrr/files/WB_UNDP_PDNA_MACRO_SP_ 
+FINAL.pdf
+21 Measured in basic price
+22 The economic impact on GDP, estimated at NPR 31 billion (in basic price), is the difference between the Gross Value Added estimated just prior to the earthquake on April 
+22 and the revised projection of June 6. An estimate of the production loss is much higher at NPR 51.5 billion.

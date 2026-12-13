@@ -1,0 +1,19 @@
+Marsyangdi	 78 6.28 22 5.16 -71.79 -17.90
+Seti	 10 0.26 6 0.11 -40.00 -56.54
+Kali Gandaki 96 3.29 26 1.88 -72.92 -42.86
+Basin sub-total 338 12.50 116 9.53 -65.68 -23.73
+Karnali River Basin
+Bheri	 152 9.16 56 6.94 -63.16 -24.26
+Tila 71 4.97 73 3.58 2.82 -28.01
+Mugu	Karnali	 280 8.56 218 5.03 -22.14 -41.29
+Humla Karnali 345 13.01 346 12.19 0.29 -6.29
+Kawari 44 1.57 24 0.77 -45.45 -50.70
+West	Seti	 15 0.40 25 0.65 66.67 63.00
+Basin sub-total 907 37.67 742 29.16 -18.19 -22.59
+Mahakali Basin
+Mahakali	 16 0.38 9 0.137 -43.75 -63.95
+Total 2,323 75.64 1,466 64.75 -36.89 -14.36
+Note:	data	for	the	2001	survey	were	derived	from	topographic	maps	based	on	survey	data	from	the	1950s	and	60s	and	satellite	images	
+of	between	1984	and	1994;	data	for	the	2009	survey	were	derived	from	satellite	images	from	2005/06	(see	text).
+Changes Over Time 
+The inconsistency between the data sources in the inventory of 2001 and the present study presents a problem in obtaining

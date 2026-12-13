@@ -1,0 +1,14 @@
+Mean area  
+(sq.km)
+No. of glaciers Total area  
+(sq.km)
+Highest 
+elevation
+(masl)
+Lowest elevation
+(masl)
+Koshi 779 1,410 1.81 843 1,180 8,437 3,962
+Gandaki 1,025 2,030 1.98 1,337 1,800 8,093 3,273
+Karnali 1,361 1,741 1.27 1,461 1,120 7,515 3,631
+Mahakali	 87 143 1.65 167 112 6,850 3,695
+Total 3,252 5,324 1.64 3,808 4,212

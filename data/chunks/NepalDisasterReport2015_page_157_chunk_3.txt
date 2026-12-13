@@ -1,0 +1,27 @@
+used to provide information about areas at 
+risk of inundation during a flood event. The 
+results of the regional flood outlook piloted 
+in 2014 indicate that it is a promising tool 
+that may support effective flood forecasting 
+at the national level.
+References
+Chhetri, MBp; Bhattarai, D (2001) Mitigation 
+and management of floods in Nepal. His 
+Majesty’s Government of Nepal, Ministry 
+of Home Affairs, Kathmandu: Nepal
+Kansakar, sr; Hannah, DM; Gerrard, J; 
+rees, G (2004) spatial pattern in the 
+precipitation regime of Nepal. int. J. 
+Climatol. 24: 1645–1659
+Madsen, H., rosbjerg, Damgard, J., 
+Hansen, F.s. (2003) Data assimilation 
+in the MiKe 11 Flood Forecasting 
+system using Kalman filtering. Water 
+resources systems— Hydrological 
+risk, Management and Development 
+(proceedings of symposium ils02b 
+held during iUGG2003 al sapporo. 
+July 2003). iAHs publ. no. 281. 2003
+regmi, s (2014) Monsoon 2014. soHAM 
+Newsletter. Vol 15 No 1.
+Shrestha, MS; Grabs, WE; Khadgi, VR

@@ -1,0 +1,23 @@
+(HKH-HYCos). the aim of HKH-HYCos is 
+to enhance regional cooperation in hydro-
+meteorological data collection and sharing 
+for flood forecasting to support disaster 
+prevention and flood management at the 
+regional level (shrestha et al., 2015). Using 
+advanced technologies for data collection 
+and transmission the project has upgraded 
+38 hydrometeorological stations in four 
+countries to transmit real-time data on river 
+level and rainfall, 12 of which are in the Koshi 
+Basin of Nepal. the real-time data available 
+from the region, satellite based products 
+and weather forecasts are assimilated into 
+rainfall runoff model using Mike 11.
+The HKH-HYCOS regional flood outlook 
+provides real-time flood information products 
+pertaining to the threat of potential large-scale 
+flooding in the Ganges Brahmaputra basins 
+to provide adequate products to the national 
+hydrometeorological agencies to support 
+and enhance national flood forecasting and 
+warning services. the model includes 86

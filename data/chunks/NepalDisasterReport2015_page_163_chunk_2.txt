@@ -1,0 +1,22 @@
+15 9-May-14 Dang rajpur-9 Fire 33
+16 13-May-14 Kapilbastu Maharajgunj-2 Fire 1 29
+17 15-May-14 sunsari ramgunj 
+Belgachhiya-9
+Fire 17
+18 2-Jun-14 Bardiya sanoshree-1 thunderbolt 1 3
+19 7-Jun-14 Bajura Kolti-1,2 Flood 3 1 30
+20 19-Jun-14 pyuthan Khung-8 landslide 5 1
+21 19-Jun-14 Gulmi Aglung-8 landslide 9
+22 9-Jul-14 Nuwakot rautbesi-6 thunderbolt 12
+23 19-Jul-14 Kanchanpur Bhimdutta-11,12,13 Flood 163
+24 19-Jul-14 Kanchanpur Belauri-7 Flood 50
+25 2-Aug-14 sindhupalchowk Mankha-1 landslide 33 123 47 478
+26 4-Aug-14 sankhuwasabha sabun-3 landslide 8 2 3
+27 9-Aug-14 Dolakha Jiri-7 landslide 4 8
+28 14-Aug-14 surkhet Different places Flood 34 91 26 3866
+29 13-Aug-14 Bardiya Different places Flood 33 15 2 17376
+30 13-Aug-14 Banke Different places Flood 15 5 2 10763
+31 14-Aug-14 Dang Different places Flood 14 4 2 3984
+32 14-Aug-14 rautahat Dharampur-6,7,8,9 Flood 250
+33 14-Aug-14 rukum Chunabang-8 landslide 2 2
+34 15-Aug-14 Gorkha phinam-6 landslide 3 8

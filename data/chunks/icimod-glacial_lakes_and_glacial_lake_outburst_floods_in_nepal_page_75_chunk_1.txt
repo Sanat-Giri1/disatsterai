@@ -1,0 +1,21 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+65
+Modelling Results
+Dam-breach analysis and flood simulation
+The NWS breach model was used for numerical 
+estimation of breaching times and possible breach 
+peak floods from the three lakes. More than 20 outburst 
+scenarios for each lake were modelled in NWS-BREACH 
+to test the sensitivity of the input parameters and their 
+influence on results.
+The breach height for all three lakes was derived as  
+20 m with breaching times of 0.62, 0.92, and 2.69 
+hours and peak flows at the time of flow as 7,242; 
+4,750; and 5,817 cumecs for Tsho Rolpa, Thulagi Lake, 
+and Imja Tsho respectively (Figures 8.2 a, b, and c).
+Flood routing 
+The outburst hydrographs of NWS-BREACH were used in 
+DAMBRK for one-dimensional hydrodynamic flood routing 
+for all three lakes. The potential flood stage, flood wave 
+travel time, time to peak flood stage, and corresponding 
+water surface elevations in downstream areas were

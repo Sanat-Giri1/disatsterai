@@ -1,0 +1,9 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+47
+1957-59,	Survey	of	India	Topography	Map	 1960	-	68,	Schneider	Map	 21	November	1973,	Corona	Image
+2	November	1975,	Landsat	MSS	 2	December	1983,	SpaceLab	IR	 17	December	1991,	Landsat	TM	
+20	October	1992,	Aerial	Photo	 1993-94,	Field	Survey	WECS		 15	January	1999,	LISS-3
+30	October	2000,	Landsat	ETM+		 19	January	2007,	AVNIR-2	 August	2009,	Field	Survey	ICIMOD
+Figure 7.7:  Development of Tsho Rolpa from 1957 to 2009 based on Topography Map (1957-59), Schneider Map (1960-68),  
+Corona (1973), Landsat MSS (1975), SpaceLab IR (1983), Landsat TM (1991), Aerial Photo (1992),  LISS-3 (1999),  
+Landsat ETM+ (2000), AVNIR-2 (2007), WECS Field Survey (1993-94) and ICIMOD (2009)

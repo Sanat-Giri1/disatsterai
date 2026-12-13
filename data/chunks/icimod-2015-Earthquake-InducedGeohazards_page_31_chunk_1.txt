@@ -1,0 +1,16 @@
+23
+The Impact of Nepal’s 2015 Gorkha earthquake-induced geohazards
+Figure 20: Landslide blocking the Tom Khola near Prok village, Gorkha
+Source: Resourcesat-2 LISS IV Mx, ISRO; left, 1 April 2015, right, 30 April 2015
+Figure 21: Landslide from Lanjam glacier terminal moraines blocking the Budhi Gandaki River in Manaslu
+Source: WorldView 1 from 9 December 2009, and SPOT 6 from 27 April 2015
+Before After
+Snow
+Snow
+Cloud
+WorldView 1 panchromatic image
+WV01 - December 9, 2009
+Projection: Nepal Albers Equal Area conic
+SPOT 6 panchromatic image
+SPOT6_MS_20154270436344_ORT_1281790101 - April 27, 2015
+Projection: Nepal Albers Equal Area Conic

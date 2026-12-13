@@ -1,0 +1,6 @@
+Gross domestic product  (Gdp) at basic prices 0.16 4.61 3.76 5.05 4.58 3.04 30711
+ 
+taxes less subsidies on products -0.47 6.68 8.16 8.88 9.34 6.66 5814
+Gross domestic product (Gdp) 0.12 4.78 4.13 5.38 5.00 3.36 36526
+Source: CBS (revised June 8, 2015)
+Note 1: All figures in percentage except indicated otherwise

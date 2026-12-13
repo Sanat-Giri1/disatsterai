@@ -1,0 +1,12 @@
+district attorney 45                  -   45                  -   45 
+district Court 295                  -   295                  -   295 
+dolIdar Building, Shree mahal, pulchowk 213                  -   213                  -   213 
+dtCo 85                  -   85                  -   85 
+Ilaka office 128                  -   128                  -   128 
+Judgement execution directorate 17                  -   17                  -   17 
+kathmandu metropolitan City, Bagh durbar 213                  -   213                  -   213 
+ministry of General admin 298                  -   298                  -   298 
+ministry of home affairs 298                  -   298                  -   298 
+municipal Building 551                  -   551                  -   551 
+municipal Ward Building 625                  -   625                  -   625 
+National human rights Commission 866                  -   866                  -   866

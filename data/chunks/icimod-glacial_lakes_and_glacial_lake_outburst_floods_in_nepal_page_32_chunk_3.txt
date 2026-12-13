@@ -1,0 +1,19 @@
+Delineation of surface water can be achieved using spectral reflectance differences. Water strongly absorbs light in the near- 
+and middle-infrared wavelengths (0.8 – 2.5 µm). The Normalised Difference Water Index (NDWI) was used for automated 
+glacial lake detection (Huggel 2002) followed by visual interpretation. DEM and Google Earth were used for better 
+visualisation, especially for lakes in shadow and/or snow-covered areas. 
+Parameters of the glacial lake inventory
+Altogether 18 different parameters were considered in the glacial lake inventory, divided into four groups: information about 
+the hydrological basin, data about the glacial lake, data sources, and information about the associated glacier:
+•	 Information	about	the	hydrological	basin	
+Name of basin –
+Name of sub-basin –
+Drainage  –
+•	 Source	of	database	and	date	
+Source of elevation data  –
+Data source  –
+Data source date –
+ Information about the associated glacier•	
+ Code  –
+ Glacier name  –
+ Distance from lake –

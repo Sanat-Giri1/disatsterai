@@ -1,0 +1,12 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+73
+9  Vulnerability Assessment
+Introduction
+To assess, and then mitigate, GLOF risks, it is essential first to estimate the actual potential for damage. This entails 
+understanding both the hazard magnitude and the physical and socioeconomic vulnerability downstream. Determining the 
+probability and magnitude of an event and assessing vulnerability and risk, are necessary for the preparation of response 
+strategies. The probability of loss and /or damage can only be substantially reduced and resilience and /or restoration 
+enhanced after a proper assessment of probable flood magnitude and impact. This chapter deals with vulnerability 
+assessment. 
+There are two effects related to a GLOF hazard, a primary one characterised by inundation, erosion, and sedimentation up 
+to the maximum calculated flood level, and a secondary one of slope failure that extends beyond the flood level depending

@@ -1,0 +1,22 @@
+NepAl DisAster report 2015124 NepAl DisAster report 2015 125
+have occurred in the past are simulated 
+correctly. the components of the regional 
+flood outlook system are illustrated in Figure 
+6. the developed model forms the basis of 
+the real-time flood forecasting system, which 
+will require real-time data from the various 
+sub basins within the participating countries. 
+the computed forecasts are based on data 
+assimilation using the actually observed 
+real-time data, which is found to significantly 
+improve forecasts (Madsen et al., 2003). the 
+real-time information allows comparison of 
+observed and forecast data for evaluation of 
+the performance of the developed system. 
+the model was piloted to simulate the 
+flows during the 2014 monsoon. Observed 
+discharge data were assimilated at several 
+gauging stations up to the time of forecast. 
+the model was used to prepare forecasts 
+with a lead-time of 72 hours every 12 
+hours.  From 14-16 August, when many

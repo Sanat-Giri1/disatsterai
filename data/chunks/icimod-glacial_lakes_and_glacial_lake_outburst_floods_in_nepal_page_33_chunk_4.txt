@@ -1,0 +1,28 @@
+Drainage  –
+•	 Source	of	database	and	date	
+Source of elevation data  –
+Data source  –
+Data source date –
+ Information about the associated glacier•	
+ Code  –
+ Glacier name  –
+ Distance from lake –
+•	 Data	about	the	glacial	lake	
+Code  –
+Longitude –
+Latitude –
+Elevation  –
+Lake area –
+Lake length –
+Orientation  –
+Class  –
+Level of potential hazard –
+Distribution and characteristics of glacial lakes
+The inventory identified a total of 1,466 glacial lakes in Nepal (Figure 4.2 and Table 4.3). Nine lakes were mapped in the 
+Nepalese part of the Mahakali river basin with a total area of 0.137 sq.km; 742 lakes were mapped in the Karnali basin 
+with a total area of 29.147 sq.km — the largest number and greatest lake area in any one basin; 116 glacial lakes were 
+mapped in the Gandaki basin with a total area of 9.538 sq.km — the largest average size in any basin (0.082 sq.km); and 
+599 lakes were mapped in the Koshi basin with a total area of 25.958 sq.km. 
+Legend
+Glacial lake
+Glacier

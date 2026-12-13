@@ -1,0 +1,11 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+41
+15	December	1962,	Corona	Image		 1967,	Survey	of	India	Topographic	Map		 15	October	1975,	Landsat	MSS
+	9	April	1984,	Landsat	4	 11	December	1989,	Landsat5	TM		 April	1992,	Field	Survey	WECS			
+20	October	1992,	Aerial	Photo		 July	1997,	Field	Survey	GEN/DHM		 15	January	1999,	LISS-3		 	
+October	2001,	Landsat	ETM+			 April	2002,	Field	Survey	GEN		 5	November	2005,	Landsat	ETM+
+4	December	2006,	ALOS	PRISM		 20	November	2007,	AVNIR-2		 24	November	2008,	AVNIR-2	
+Figure	7.3:	Development of Imja Tsho from 1962 to 2010 based on Corona (1962) images, Topographical Map (1967),  
+Landsat MSS (Oct 1975), Landsat TM (April 1984, Dec 1989), Aerial photo (1992), LISS 3 (Jan 1999),  
+Landsat ETM+ (Oct 2001, Nov 2005), ALOS PRISM (2006), AVNIR-2 (Nov 2007, Nov 2008, and Mar 2009),  
+Field Survey (WECS 1992, DHM 1997, GEN 2002 and ICIMOD 2009), and EO1_ALI (USGS) Oct 2010)

@@ -1,0 +1,1360 @@
+
+--- Page 1 ---
+THAME VALLEY GLOF 2024    1
+Thame Valley Glacial Lake 
+Outburst Flood 2024
+CAUSES, IMPACTS AND FUTURE RISKS
+Government of Nepal  
+Ministry of Home Affairs
+National Disaster Risk Reduction 
+and Management Authority 
+
+--- Page 2 ---
+2  THAME VALLEY GLOF 2024
+Copyright © 2025
+International Centre for Integrated Mountain Development (ICIMOD)
+This work is licensed under a Creative Commons Attribution  
+Non-Commercial, No Derivatives 4.0 International License  
+(https://creativecommons.org/licenses/by-nc-nd/4.0/)
+Note
+This publication may be reproduced in whole or in part and in any form 
+for educational or nonprofit purposes without special permission from 
+the copyright holder, provided acknowledgement of the source is made. 
+ICIMOD would appreciate receiving a copy of any publication that uses this 
+publication as a source. No use of this publication may be made for resale or 
+for any other commercial purpose whatsoever without prior permission in 
+writing from ICIMOD.
+The views and interpretations in this publication are those of the author(s). 
+They are not attributable to ICIMOD and do not imply the expression of any 
+opinion concerning the legal status of any country, territory, city or area of its 
+authorities, or concerning the delimitation of its frontiers or boundaries, or 
+the endorsement of any product.
+This publication is available in electronic form at  
+www.icimod.org/himaldoc
+Disclaimer
+All information in this document is provided 'as is'. The authors make every 
+effort to ensure – but not to warranty, either express or implied – as to the 
+accuracy, reliability, timeliness, non-infringement, merchantability, and 
+fitness for a particular purpose of any of the materials. In no event shall the 
+authors or ICIMOD be liable for any loss or damages of any nature, including 
+special, indirect, punitive, or consequential damages, arising in connection 
+with the access, use, or reliance on any of the materials. Visit our website for 
+the complete terms of use.
+Published by
+International Centre for Integrated Mountain Development
+GPO Box 3226, Kathmandu, Nepal 
+ 
+Authors
+Sudan Bikash Maharjan  
+Tenzing Chogyal Sherpa  
+Arun Bhakta Shrestha
+ 
+Citation
+Maharjan, S.B., Sherpa, T.C., & Shrestha, A.B. (2025). Thame Valley 
+Glacial Lake Outburst Flood 2024: Causes, impacts and future risks. 
+ICIMOD; NDRRMA. https://doi.org/10.53055/ICIMOD.1101
+ 
+Production team
+Sunipa Das Gupta (Editor)
+Mohd Abdul Fahad (Designer) 
+Cover photo
+Sudan Bikash Maharjan 
+ 
+For further information, please contact:
+sudan.maharjan@icimod.org
+
+--- Page 3 ---
+THAME VALLEY GLOF 2024    1
+AUTHORS
+SUDAN BIKASH MAHARJAN 
+TENZING CHOGYAL SHERPA 
+ARUN BHAKTA SHRESTHA 
+Thame Valley Glacial Lake 
+Outburst Flood 2024
+CAUSES, IMPACTS AND FUTURE RISKS
+
+--- Page 4 ---
+2  THAME VALLEY GLOF 2024
+First and foremost, we extend our heartfelt thanks to the National Disaster Risk Reduction and Management Authority 
+(NDRRMA) for their exceptional leadership and for inviting us to be part of this important expedition. Their commitment 
+to advancing disaster risk reduction and fostering collaborative efforts has been invaluable to the progress of this work. 
+We would like to express our sincere gratitude to International Centre for Integrated Mountain Development (ICIMOD) 
+for giving us the opportunity to participate in this expedition, as well as for the logistical and financial support that made 
+this work possible. We also acknowledge the Asian Development Bank (ADB) and experts from BGC Engineering who 
+also participated in the expedition. Our sincere appreciation goes to the District Administration Office, Solukhumbu 
+and Sagarmatha National Park, for their prompt and necessary approval, which allowed us to conduct the Uncrewed 
+Aerial Vehicle (UAV) survey essential to this research. Their cooperation ensured that all logistical requirements were 
+met efficiently. Their partnership has been critical in enabling us to carry out this research in a responsible and effective 
+manner. 
+We would also like to thank Khumbu Pasang Lhamu Rural Municipality (KPLRM) for their unwavering support, both in 
+providing logistical assistance and for their active role in ensuring smooth execution of field activities. Their contributions 
+were pivotal to the success of this project. A special acknowledgment to Pasang Gyalzen Sherpa, the leader of Ward-
+5 of KPLRM, for his continued support during the field expedition. His consistent engagement with us and the local 
+communities, and facilitation of all the necessary support were indispensable to this work. Alongside that, we would also 
+like to thank the Sagarmatha Pollution Control Committee (SPCC) for providing their valuable drone footages of the 
+glacial lakes, which were instrumental to our investigation and analyses. Finally, we would like to express our profound 
+appreciation to the locals of Thame for their positive engagement and for generously sharing the essential details. Their 
+cooperation and insightful contributions played a vital role in the success of this project. A special thanks to Pemba Choti 
+Sherpa and Mingma Diki Sherpa from Thame for their kindness in reopening their hotel at Thyanbo for us, despite its 
+closure a week earlier and their planned departure for Kathmandu. 
+We are deeply grateful for the collective support of all these institutions and individuals, and their contributions have been 
+fundamental to the achievement of this research. 
+Acknowledgements
+
+--- Page 5 ---
+THAME VALLEY GLOF 2024    1
+1. BACKGROUND
+2. INTRODUCTION OF THE STUDY AREA
+3. CAUSES, EVIDENCE AND CASCADING   
+ IMPACTS OF THE GLOFS.
+3.1. Satellite Image Analysis and Initial Observations 
+3.2. Field Observations and Analysis
+4. UNDERSTANDING FUTURE RISKS
+5. IMPACT IN THAME VILLAGE
+6. CONCLUSION AND RECOMMENDATION
+7. REFERENCES
+2
+4
+8 
+ 
+21
+28
+35
+37
+ADB Asian Development Bank
+dGPS differential Global Positioning System
+GL Glacial lake
+GLOF Glacial Lake Outburst Flood
+HKH Hindu Kush Himalaya
+HP Hydropower plant 
+ICIMOD International Centre for Integrated Mountain  
+ Development 
+KPLRM Khumbu Pasang Lhamu Rural Municipality
+NASA National Aeronautics and Space Administration
+NDRRMA National Disaster Risk Reduction and   
+ Management Authority
+NPT Nepal Time
+NRs Nepalese Rupees
+SPCC Sagarmatha Pollution Control Committee
+UAV Uncrewed Aerial Vehicle
+Contents Acronyms
+
+--- Page 6 ---
+2  THAME VALLEY GLOF 2024
+Glacial Lake Outburst Floods (GLOFs) are among the most destructive and prominent hazards 
+in high-mountain regions, capable of releasing millions of cubic meters of water and debris in 
+a matter of hours, causing catastrophic damage downstream (Iturrizaga, 2011; Bajracharya et 
+al., 2020; Emmer et al., 2022). These floods occur when natural barriers, typically composed of 
+moraines or ice dams, fail suddenly, unleashing torrents of water that obliterate communities, 
+devastate infrastructure, and permanently reshape landscapes (Bajracharya et al., 2010; Clague et 
+al., 2021). The accelerating impacts of climate change, particularly in the Hindu Kush Himalaya 
+(HKH) region, are compounding these risks. The HKH, warming at an average of 0.28°C per 
+decade, is experiencing unprecedented glacier mass loss, which has increased by 65% in recent 
+decades compared to earlier periods (ICIMOD, 2023). This rapid glacier retreat has fuelled the 
+proliferation of over 25,000 glacial lakes across the region, spanning the Amu Darya, Indus, 
+Ganges, Brahmaputra, and Irrawaddy basins (Maharjan et al., 2018).
+These lakes, formed within and around glacier systems or on paleo-glacial landforms, exhibit 
+diverse behaviours. Proglacial lakes, directly connected to glaciers, are rapidly expanding, while 
+supraglacial lakes, perched atop glacier surfaces, are highly dynamic and transient (Maharjan 
+et al., 2018; Nie et al., 2017; Shrestha et al., 2018) via-a-vis the comparatively unchanged non-
+glacial-fed lakes on stable landforms. However, among these lakes, moraine-dammed lakes pose 
+the greatest threat, with rising water levels, seepage, and external triggers such as avalanches, 
+landslides, and earthquakes pushing these natural dams to their failure (Bajracharya et al., 
+2020; Westoby et al., 2014). These lakes, given their inherent instability, are the primary sources 
+of GLOFs (Rounce et al., 2017; Shrestha et al., 2023). The frequency of GLOFs has surged 
+dramatically since the 1930s, a delayed consequence of glacier responses to the end of the Little 
+Ice Age (Sattar et al., 2021; Veh et al., 2020). Projections suggest that their occurrence could 
+increase by three folds in the HKH region in the coming decades (Zheng et. al 2021). 
+Since the early 1920s, Nepal has witnessed over 90 Glacial Lake Outburst Floods (GLOFs), many 
+of them leaving a trail of destruction and loss (ICIMOD, 2024). Among the hardest-hit areas is the 
+Dudh Koshi Basin, a hotspot for these catastrophic events. Within the basin, the Everest region 
+Background
+2  THAME VALLEY GLOF 2024
+
+--- Page 7 ---
+THAME VALLEY GLOF 2024    3
+has emerged as a focal point, enduring more than five significant 
+GLOFs since 1977. These floods have reshaped landscapes, 
+disrupted livelihoods, and left scars that echo through time.
+The Mingbo Valley/Nare GLOF of 1977 marked the first recorded 
+GLOF event in the Everest region. Originating from below 
+Ama Dablam Mountain, it swept through the valley, damaging 
+trekking routes, farmland, and even a mini hydropower plant. 
+The remnants of the flood are still visible along the Everest Base 
+Camp trail. 
+Since then, in the last 47 years or so, the region has been 
+repeatedly struck by several GLOF events with increasing 
+severity and enduring effects. For instance, the Dig Tsho 
+GLOF of 1985, originating in Langmoche Valley, swept away 14 
+bridges, devastated cultivated land, caused extensive erosion 
+that destabilised the downstream valley, and obliterated the 
+nearly completed Namche Hydropower Plant, incurring an 
+estimated loss of $1.5 million (Vuichard and Zimmerman, 1986; 
+Bajracharya et al., 2009). The long-term effects of this event are 
+still evident with unstable floodplains and persistent landslides 
+continuing to pose significant risks to the region. 
+The Sabai Tsho/Tam Pokhari event on September 3, 1998, 
+claimed two lives, destroyed six bridges, and buried numerous 
+farmlands under debris, with property damage estimated at a 
+staggering NRs. 150.66 million  (Bajracharya et al., 2009). 
+The latest of such events is Thame Valley GLOF of August 16, 
+2024. This flood struck with alarming intensity, destroying 
+25 homes and guesthouses, a school (Thame Aadharbhut 
+Vidhyalaya), a health post (Himalayan Trust Clinic), and a vital 
+downstream bridge. The disaster displaced 135 people and 
+caused widespread panic among downstream communities 
+(Lord A. 2024). The flood’s aftermath resulted in widespread 
+destruction, causing severe erosion and deposition across the 
+valley, further destabilising floodplains. 
+To investigate the causes and future risks of glacial lake outburst 
+floods (GLOFs) in Thame Valley, along with the resulting loss 
+and damage, Nepal’s National Disaster Risk Reduction and 
+Management Authority (NDRRMA) assembled a specialised field 
+team to execute this study. Recognising the complexity of the 
+situation, NDRRMA sought the expertise of ICIMOD, a trusted 
+partner with in-depth knowledge of cryosphere science, hazard 
+and risk assessment combining in-situ and remote sensing 
+approaches. In December 2024, the field team travelled to the 
+valley to investigate the triggering factors of the disaster, identify 
+vulnerable areas, and assess the extent of the damage caused 
+by the GLOF. This investigation will provide valuable insights 
+into both the immediate impacts and long-term risks, laying 
+the foundation for more effective disaster management and 
+mitigation strategies in the future.
+
+--- Page 8 ---
+4  THAME VALLEY GLOF 2024
+Thame village, situated at an elevation of 3,800 
+meters above sea level (masl), is located within 
+Khumbu Pasang Lhamu Rural Municipality 
+(KPLRM) in Nepal’s Solukhumbu district, a region 
+widely recognised as the Everest region. The village 
+lies northwest of Namche Bazar, a critical transit 
+hub for expeditions in the Everest region (Figure 
+1). Geomorphologically, Thame is positioned on 
+a gently sloping paleo-glaciolacustrine deposit, 
+bounded on three sides by lateral and end-moraine 
+complexes, indicative of past glacial dynamics. 
+The Thame River, originating from the Thyanbo 
+Glacier on the eastern slopes of the Tashilapcha 
+Mountain range, flows through the village centre before 
+merging with the Bhote Koshi River approximately 
+600 meters downstream, cutting through an ancient 
+moraine deposit. The Thame River watershed spreads 
+over 44.3 km², with elevations ranging from 3,595 
+meters at its confluence with the Bhote Koshi River 
+to a maximum of 6,940 masl at Tengi Ragi Tau in the 
+northwest. The catchment consists of fourteen glaciers, 
+ranging in size from 0.06 km² to 0.74 km² and collectively 
+covering an area of 4 km², as determined from 2020 
+Landsat images (Figure 1 and Figure 2). Three of these 
+glaciers are debris covered and detached from steep 
+accumulation slopes, primarily fed by the ice/snow 
+avalanches and seasonal snowfall.  
+Recent high-resolution satellite imagery from Planet  
+reveals that the watershed contains eight glacial lakes, 
+ranging in size from 0.001 km² to 0.12 km². While some 
+of these lakes are known by local names, others remain 
+unnamed. To ensure clarity and consistency in this 
+report, we have numbered the lakes sequentially based 
+on their hydrological flow, starting clockwise from the 
+right side of the river (Figure 1 and Figure 3). Three of 
+the lakes have well-known local Sherpa names: Rindhi 
+Cho (GL-1), Homey Cho (GL-2), and Parchemuche Cho 
+(GL-3). Among them, Parchemuche Cho holds deep 
+religious and cultural significance for the local Sherpa 
+community, who occasionally perform pujas and 
+other ceremonies at the site. The lakes that breached 
+do not have local names. However, after discussions 
+with community members and for clarity in this report 
+we have named them after Ngole, a well-recognised 
+landmark along the Tashi Lapcha Pass, familiar to both 
+locals and trekkers. These lakes are now referred to 
+2. Introduction 
+of the Study 
+area
+
+--- Page 9 ---
+THAME VALLEY GLOF 2024    5
+as Upper Ngole Cho (GL-4) and Lower Ngole Cho (GL-5) to reflect their 
+proximity to this significant location. In addition to these five lakes, three 
+smaller glacial lakes (GL-6, GL-7, and GL-8) are situated on the left flank 
+of the basin, whereas the larger lakes (GL-1 to GL-5) are located on the 
+right flank. Among the five larger lakes, GL-4 (Lower Ngole Cho) and GL-2 
+(Homey Cho) are end moraine-dammed, while GL-3 (Parchemuche Cho), 
+located between GL-2 and GL-4, is lateral moraine-dammed. GL-1 (Rindhi 
+Cho) lies at a relatively lower elevation and is a supra-glacial lake. The 
+largest lake, GL-5 (Upper Ngole Cho), is bedrock-dammed and connected 
+to the Thyanbo Glacier, the largest glacier in the watershed, with a thin 
+layer of moraine covering its surface (Figure 3).
+FIGURE 1: LOCATION MAP OF THAME WATERSHED SHOWING GLACIERS AND GLACIAL LAKES IN THE WATERSHED.
+
+--- Page 10 ---
+6  THAME VALLEY GLOF 2024
+FIGURE 2: LONGITUDINAL PROFILE (BLUE LINE) AND FLOOD WIDTH (BROWN LINE) OF THAME RIVER STARTING FROM THE SNOUT OF THE UPPER NGOLE CHO (GL-5) 
+TO THE CONFLUENCE OF THE BHOTE KOSHI NADI.  
+Upper lake snout
+Lower Lake Snout
+Thengbo
+Thame village start
+Thame village end
+Bhote koshi nadi
+0
+50
+100
+150
+200
+250
+300
+350
+400
+450
+500
+550
+3,400
+3,600
+3,800
+4,000
+4,200
+4,400
+4,600
+4,800
+5,000
+5,200
+5,400
+5,600
+0 1 2 3 4 5 6 7 8 9 10 11 12
+Flood width (m)
+Elevation (masl)
+Distance from lake snout (km)
+River L-Profile Location Flood width (m)
+6  THAME VALLEY GLOF 2024
+Deposition Deposition
+Deposition
+ErosionErosion Erosion
+
+--- Page 11 ---
+THAME VALLEY GLOF 2024    7
+FIGURE 3: THE FIVE LAKES EXHIBIT THEIR DISTINCT CHARACTERISTICS AT THE HEADWATERS OF THAME WATERSHED. (GL-1: SUPRAGLACIAL LAKE; GL-2 AND GL-4: 
+END-MORAINE DAMMED LAKES, GL-3: LATERAL MORAINE-DAMMED LAKE; GL-5: BEDROCK-DAMMED LAKE)
+GL-5 (Upper Ngole Cho) 
+4900 masl
+GL-5 (Upper Ngole Cho) 
+4900 maslGL-4 (Lower Ngole Cho) 
+4723 masl
+GL-4 (Lower Ngole Cho) 
+4723 maslGL-2 (Homey Cho) 
+4723 masl
+GL-2 (Homey Cho) 
+4723 masl
+18 November 2019 16 August 2024
+GL-1 (Rindhi Cho) 
+4670 masl
+GL-1 (Rindhi Cho) 
+4670 masl
+GL-3 (Parchemuche 
+Cho) 4800 masl
+GL-3 (Parchemuche 
+Cho) 4800 masl
+
+--- Page 12 ---
+8  THAME VALLEY GLOF 2024
+3.1. Satellite Image Analysis and Initial 
+Observations
+Immediately after the flood in Thame village, we 
+accessed high-resolution Planet satellite images 
+through the National Aeronautics and Space 
+Administration (NASA) Team via ICIMOD’s SERVIR 
+HKH Program. The satellite images, along with 
+available online field videos, revealed that the flood 
+originated from two lakes at the headwaters of 
+Thame River viz. Upper Ngole Cho (GL-5) and Lower 
+Ngole Cho (GL-4) had breached due to a cascading 
+effect between the two. This initial analysis showed 
+that breach had occurred at Lower Ngole Cho (GL-4). 
+However, due to persistent cloud it remained unclear 
+whether Upper Ngole Cho (GL-5) also breached or 
+merely experienced an overflow.  
+Satellite imagery captured at three key time points-2 
+hours and 45 minutes prior to the flood event, 21 hours 
+post-flood, and on August 31, 2024-provided further 
+insights into the changes within the glacial lakes and 
+their flow paths (Figure 4 to Figure 7). Analysis of the 
+before and after images revealed that Upper Ngole Cho 
+(GL-5) experienced a 20% reduction in surface area, 
+while Lower Ngole Cho (GL-4) saw a more substantial 
+decrease of 60%. These reductions, coupled with vivid 
+evidence of the breach at the snout of Lower Ngole Cho, 
+confirmed the occurrence of a GLOF. The flood path 
+3. Causes, 
+Evidence and 
+Cascading 
+impacts of the 
+GLOFs
+
+--- Page 13 ---
+THAME VALLEY GLOF 2024    9
+was also clearly visible in the imagery, marked by a shift in color 
+from red (indicating vegetation) to bright grey tones, suggesting 
+erosion and deposition of debris downstream. This transition 
+further supported the conclusion that the overflow in Upper 
+Ngole Cho (GL-5) triggered the GLOF, which then impacted 
+Lower Ngole Cho and affected the surrounding catchment area.
+In addition, a comparison of satellite images from August 15 
+and 16, 2024, revealed notable changes in snow cover over the 
+glacier surface and the surrounding upstream slopes, indicating 
+rapid snowmelt (Figure 4 and Figure 5). The absence of heavy 
+cloud cover and the presence of only patchy cloud cover, which 
+allowed views of the lakes and some portions of the glacier, 
+ruled out the likelihood of significant rainfall during this period. 
+This suggests that an ice avalanche or rock avalanche from the 
+steep hillslopes might have triggered the lake’s breach/overflow. 
+However,  persistent cloud cover did exist over the lower portion 
+of the glacier, due to which it was not possible to understand the  
+definitive cause of the event (Figure 4 to Figure 7). This limitation 
+highlighted the need for detailed field investigations to assess 
+potential trigger mechanisms, identify geomorphic changes, and 
+determine the actual cause of the lake’s breach.
+FIGURE 4: A SATELLITE IMAGE FROM AUGUST 15, 2024, JUST ONE DAY BEFORE 
+THE EVENT, DISPLAYS THE GLACIERS, SNOW-COVER ON GLACIER SURFACE AND 
+HILLSLOPES, AND GLACIAL LAKES LOCATED AT THE HEADWATERS OF THAME 
+RIVER CATCHMENT.
+FIGURE 5: A SATELLITE IMAGE CAPTURED AT 10:16 AM NPT ON AUGUST 
+16, 2024, JUST 2 HOURS AND 44 MINUTES BEFORE THE EVENT, REVEALS 
+FIVE DISTINCT GLACIAL LAKES. THE IMAGE ALSO INDICATES NOTICEABLE 
+CHANGES IN SNOW COVER ON THE GLACIER SURFACE AND THE STEEP 
+HILLSLOPES UPSTREAM OF THE GLACIAL LAKES. 
+GL-6 GL-6GL-7 GL-7
+GL-5 GL-5
+GL-4 GL-4
+GL-3 GL-3
+GL-2 GL-2
+GL-1 GL-1
+GL-8 GL-8
+
+--- Page 14 ---
+10  THAME VALLEY GLOF 2024
+FIGURE 6: SATELLITE IMAGE OF  AUGUST 17, 2024, SHOWING SIGNIFICANT 
+CHANGES IN SIZE OF THE TWO GLACIAL LAKES (BLUE BOUNDARY FROM AUGUST 
+16, 2024 AND BLACK BOUNDARY FROM AUGUST 17,2024) AND DEBRIS FLOW 
+ALONG THE RIVER VALLEY. NOTE THAT AREAS UPSTREAM OF THE GLACIAL LAKES 
+ARE LARGELY OBSCURED BY CLOUD COVER.
+FIGURE 7: SATELLITE IMAGE OF AUGUST 31, 2024, SHOWING SIGNIFICANT 
+CHANGES IN SIZE OF THE TWO GLACIAL LAKES (BLUE BOUNDARY FROM 
+AUGUST 16, 2024 AND BLACK BOUNDARY FROM AUGUST 17, 2024) AND 
+DEBRIS FLOW ALONG THE RIVER VALLEY. NOTE THAT AREAS UPSTREAM OF 
+THE GLACIAL LAKES ARE LARGELY OBSCURED BY CLOUD COVER.
+GL-6 GL-6GL-7 GL-7
+GL-5 GL-5
+GL-4 GL-4
+GL-3 GL-3
+GL-2 GL-2
+GL-1 GL-1
+GL-8 GL-8
+3.2. Field Investigation and Analysis
+The field investigation was carried out from November 29, 
+2024 to December 8, 2024 in collaboration with the teams 
+consisting of experts from the National Disaster Risk Reduction 
+and Management Authority (NDRRMA), Asian Development 
+Bank (ADB), BGC Engineering and Khumbu Pasang Lhamu 
+Rural Municipality (KPLRM) (Image 1). The objectives of 
+the investigation were to understand the main cause behind 
+the GLOF, assess the potential future risks in the catchment 
+and evaluate the impact of the floods, including damage to 
+infrastructure and effects on local communities. 
+The field investigation included an Uncrewed Aerial Vehicle 
+(UAV) survey paired with a differential Global Positioning System 
+(dGPS) for precise geospatial measurements, to develop ultra-
+high resolution aerial imagery. The investigation also included 
+expert visual assessments of geological and geomorphological 
+features and morphological changes in the catchment. During 
+the field survey at the glacial lake area, on December 3 and 4, 
+2024, strong and persistent gusty winds significantly impacted 
+the team’s efforts. The strong winds not only hindered the survey 
+but also posed safety risks, at times knocking team members 
+off balance as they navigated the steep and rocky terrain. 
+
+--- Page 15 ---
+THAME VALLEY GLOF 2024    11
+IMAGE 1: GROUP PHOTO OF THE FIELD TEAM FROM ICIMOD, NDRRMA, ADB, AND BGC, ALONG WITH THE CHAIRPERSON OF KPLRM WARD-5 AND LOCAL RESIDENTS, TAKEN 
+AFTER THE SUCCESSFUL UAV FLIGHT IN THAME VILLAGE.  |  PHOTO: TENZING CHOYAL SHERPA
+Due to these conditions, a UAV survey over the lake area was 
+deemed unfeasible. Instead, we relied on visual inspections 
+with our geological and geomorphological expertise, and dGPS 
+measurements to assess the lake-breached area and moraine 
+morphology. However, a UAV survey was successfully conducted 
+in Thame village, located near the confluence of Thame River 
+and Bhote Koshi Nadi. approximately 8-9 kms downstream from 
+the glacial lake site.  Key features measured included moraine 
+heights, the breached level, lake-water levels, and erosion 
+patterns along the river valley from the upper lake to the lower 
+lake. These observations provided crucial insights into the 
+physical processes and geomorphic impacts of the event.
+
+
+--- Page 16 ---
+12  THAME VALLEY GLOF 2024
+3.2.1 TRIGGER AND CAUSE OF THE GLOF
+Our field investigation found no evidence of snow or ice 
+avalanches above the lake, ruling them out as the cause of the 
+breach. In contrast, a rock avalanche on the left flank of Upper 
+Ngole Cho (GL-5) was identified as the primary cause of the 
+lake’s breach (Image 2). The avalanche, with an approximately 
+200-meter fall, generated a high-energy displacement wave 
+that overflowed through the lake’s outlet causing significant 
+erosion of the moraine deposits atop of the bedrock. The section 
+of the dam eroded measures 4.5 meters in thickness and 20.7 
+meters in width (Image 3). Analysis of satellite imagery and field 
+measurements indicates that approximately 1.56 × 105 m³ of water 
+was discharged from the lake during this event. In the aftermath, 
+several islands became visible on the lake’s surface near the 
+glacier snout, due to the lowering water level. The ongoing glacier 
+ice calving and the presence of these islands near the glacier 
+snout further suggest that the glacial lake continues to expand on 
+the distal side towards the glacier (Image 4). 
+IMAGE 2: FIELD PHOTO SHOWING THE SCAR OF ROCK AVALANCE AND DEPOSITION AT THE LEFT SIDE OF THE UPPER NGOLE CHO (GL-5). THE SCAR IS APPROXIMATELY 200M 
+HIGH FROM THE CURRENT LAKE WATER LEVEL.  |  PHOTO: SUDAN BIKASH MAHARJAN
+Shattered rock fragment desposit
+~5100 masl
+4885.25 masl
+Scar
+
+--- Page 17 ---
+THAME VALLEY GLOF 2024    13
+IMAGE 3: FIELD PHOTO SHOWING THE BREACH PART OF THE MORAINE ON TOP OF BED-ROCK DAMMED OF UPPER NGOLE CHO (GL-5). DOTTED LINE SHOWING THE 
+BREACHED WIDTH AND HEIGHT MEASURED USING THE dGPS AND SOLID LINE SHOWING PREVIOUS LAKE-WATER LEVEL.  |  PHOTO: SUDAN BIKASH MAHARJAN
+Water level, 4889.85 masl
+Water level, 4885.25 masl
+4.6m
+20.7m
+IMAGE 4: FIELD PHOTOGRAPH OF 4 DECEMBER 2024  (PHOTO: SUDAN BIKASH MAHARJAN) AND DRONE FOOTAGE CAPTURED ON 17 OCTOBER 2024 BY SAGARMATHA 
+POLLUTION CONTROL COMMITTEE (SPCC) SHOWS NO ANY SIGN OF ICE AVALANCHES FROM THE THYANGBO GLACIER. 
+
+--- Page 18 ---
+14  THAME VALLEY GLOF 2024
+The breach of Upper Ngole Cho impacted Lower Ngole Cho. 
+Following the initial lake breach at Upper Ngole Cho, the 
+released floodwater experienced a 120 m vertical drop from the 
+lake’s outlet. This rapid descent, in turn, amplified the volume 
+of water and eroded debris downstream, directly impacting 
+Lower Ngole Cho (GL-4). This increased pressure, combined 
+with the erosive force of the high-velocity flow, rapidly weakened 
+the structurally unconsolidated moraine. As the floodwaters 
+continued to erode the moraine, it eventually failed, resulting 
+in a breach measuring 21.6 meters in depth and approximately 
+51 meters in width (Image 5). The lake-area changes based 
+on the satellite imagery and pre-and post-event water level 
+measurements (Image 6) in the field indicate that roughly 3.03 X 
+105 m3 of water was released from this lake. This sudden release of 
+impounded water from Lower Ngole Cho (GL-4) further amplified 
+the flood’s magnitude, intensifying downstream geomorphic and 
+hydrological disruptions.
+IMAGE 5: A FIELD PHOTOGRAPH SHOWING THE FULLY OPENED OUTLET OF THE LOWER NGOLE CHO (GL-4).  |  PHOTO: SUDAN BIKASH MAHARJAN 
+~51 m
+21.6 m
+4722.9 masl
+4701.3 masl
+
+--- Page 19 ---
+THAME VALLEY GLOF 2024    15
+IMAGE 6: A FIELD PHOTOGRAPH SHOWING THE REMAINING PORTION OF LOWER NGOLE CHO (GL-4) WITH CHANGES IN LAKE LEVEL AFTER THE FLOOD.  
+ |  PHOTO: SUDAN BIKASH MAHARJAN
+IMAGE 7: EROSIONAL SCAR ON THE MORAINE AT THE RIGHT BANK OF THE RIVER AND SEDIMENT DEPOSITION ALONG THE RIVER FLOW AT ABOUT 1 KM DOWNSTREAM FROM 
+THE BREACHED LOWER NGOLE CHO (GL-4).  |  PHOTO: SUDAN BIKASH MAHARJAN
+Water level - 4722.9 masl
+4712.8 masl
+Lateral 
+MoraineDeposition of 
+coarser material
+
+--- Page 20 ---
+16  THAME VALLEY GLOF 2024
+3.2.2 TEMPORARY POND FORMATION AND SECONDARY BREACH 
+As the GLOF advanced downstream, the flow evolved into a 
+hyper-concentrated slurry, entraining large boulders and coarse 
+debris while eroding the moraine and adjacent deposits (Image 
+7). The  flood caused extensive channel incision and bank 
+erosion along its course. Upon reaching the Thyanbo outwash 
+plain, wide gently sloping area formed by the depositions of finer 
+sediments, primarily sand and silt, that was carried from the 
+glacier by meltwater streams approximately 3 km downstream 
+of Lower Ngole Cho (GL-4), the flow velocity reduced, facilitating 
+the deposition of finer sediments in the plain area and coarser 
+sediments in upstream.
+At the downstream end of the Thyanbo outwash plain, the 
+river channel gradually narrows, restricting flow and causing a 
+backwater effect. This led to the formation of a temporary pond as 
+floodwaters backed up behind the choke point. Field observations 
+and local testimonies confirmed the presence of this transient 
+lake. The deposition of finer sediments ranging from 0.5m to 
+more than 2m thick spreading over the outwash plan, including 
+silt and sand, suggest a significant reduction in transport capacity 
+(Image 8). The subsequent release of flood water from the 
+temporary pond due to increased hydrostatic pressure released a 
+surge of water and sediment that further intensified downstream 
+erosion and sediment transport dynamics.
+Erosion scar
+Moraine deposit
+Deposition of 
+coarse material
+Thyanbo 
+Outwash plain
+A
+
+--- Page 21 ---
+THAME VALLEY GLOF 2024    17
+>1m
+Finer 
+sediment 
+desposit
+Choke point
+Height >2m
+Flood level mark
+IMAGE 8: EROSION SCAR ON GLACIER MORAINE DEPOSIT AT RIGHT BANK AND DEPOSITION OF COARSER MATERIALS AT UPPER PART OF THE THYANBO PLAIN (A), FINER 
+SEDIMENTS DEPOSITION AND MARKING OF FLOOD LEVEL AT THE THYANBO PLAIN AREA INDICATING A TEMPORARY PONDING (B, C), AND EROSION AT THE CHOKE POINT AT 
+THE THYANBO FLOOD PLAIN (D)  |  PHOTO: SUDAN BIKASH MAHARJAN
+D
+B C
+
+--- Page 22 ---
+18  THAME VALLEY GLOF 2024
+3.2.3 EROSION AND DEPOSITION ALONG THE RIVER  
+The breaching of the temporary pond in 
+the Thyanbo outwash plain area intensified 
+erosive forces, amplifying the flood 
+impact downstream. The rapid release 
+of the previously blocked floodwaters 
+mobilised large quantities of debris from the 
+obstruction point, which then passed through 
+the narrow, steep river channel beyond the 
+Thyanbo plain, causing extensive erosion 
+along its path. The valley from Thyanbo 
+outwash plain to about one kilometre 
+upstream of Thame village consists of a 
+series of fan/apron deposits on the right side 
+and moraine deposits on the left, forming the 
+narrow and steep river channel (Figure 8 and 
+Image 9). The flood severely eroded the loose 
+sediments from the toe of these deposits 
+along its route and deposited them in the 
+upper section of Thame village. The slope of 
+the river valley decreases and widens before 
+it enters Thame village, from where the flood 
+spreads out in a fan shape covering the entire 
+valley (about 500m in width) and starts to 
+deposit a larger amount of coarser sediment 
+on its floor-extensively impacting the upper 
+section of the village. It caused extensive 
+destruction, completely damaging numerous 
+hotels, houses, schools, agricultural land, 
+and the intake of Khumbu hydropower plant 
+(HP), while also depositing sediment in the 
+surge tank. 
+FIGURE 8: HIGH RESOLUTION SATELLITE IMAGES FROM GOOGLE VIEWING TOWARD EAST FROM THE HEADWATERS 
+SHOWING THE SEQUENCES FOR FAN DEPOSITS ON THE RIGHT SIDE AND MORAINE DEPOSITS WITH PERI-GLACIAL 
+LANDFORMS ON THE LEFT SIDE OF THE RIVER.
+Peri glacial 
+landforms
+Lateral 
+moraine 
+deposit
+Thame village
+Fan deposits
+
+--- Page 23 ---
+THAME VALLEY GLOF 2024    19
+Further downstream, in the lower section 
+of Thame village, the flood channelised 
+to the path of the narrow and steep river 
+channel. It extensively eroded the glacio-
+lacustrine deposits and incised the river 
+channel, leading to landslides, subsidence 
+of the riverbanks and development of larger 
+number of sequential tension cracks along 
+the banks extending up to 100 meters on 
+both sides of the river. These landslides, 
+subsidence and tension cracks at the lower 
+section of the village also severely impacted 
+many hotels, private houses, helipad, and 
+agriculture lands, and further risking the 
+stability of the surge tank and penstock 
+pipeline of the hydropower in longer run.
+These findings highlight that the current 
+disaster in Thame was not caused by a single 
+hazard in the valley. The event began with 
+a rock avalanche on the upper Ngole Cho, 
+which breached and caused subsequent 
+breach of the lower Ngole Cho. While the 
+size of the lakes is relatively small, the 
+downstream impact was greatly amplified 
+by several factors in the river valley.  The 
+120-meter vertical drop from the upper 
+glacial lake significantly increased the flow’s 
+power, eroding large amounts of sediment 
+and triggering a larger breach in the lower 
+glacial lake. The para-glacial landforms in the 
+valley played a critical role in intensifying the 
+massive sediment flows. 
+FIGURE 9: FIELD PHOTOS VIEWING WEST FROM THAME VILLAGE SHOWING THE FAN DEPOSITS ON THE RIGHT SIDE 
+OF THE NARROW AND STEEP RIVER CHANNEL WITH FRESH EROSION SCAR ON EITHER SIDE OF THE RIVERBANK AND 
+DEPOSITION OF FLOOD SEDIMENTS.  |  PHOTOS BY: SUDAN BIKASH MAHARJAN
+
+--- Page 24 ---
+20  THAME VALLEY GLOF 2024
+Once the high flow released and began eroding the end moraine 
+of the lower glacial lake, the decrease in river’s gradient initiated 
+a sequence of sediment deposits, including side erosion of 
+cascading moraines along the right bank. The deposition of finer 
+sediments and the flood’s mark, more than 2 meters high, in 
+the wide outwash plain (650 meters long by 180 meters wide) in 
+Thyanbo suggest temporary ponding, which reduced the flow 
+velocity. As the water flowed beyond the Thyanbo outwash plain, 
+it encountered a high-gradient slope and narrow channel, with 
+old moraine deposits on the left bank and the sequence of apron 
+and fan deposits in the right bank further intensifying erosion, 
+leading to severe impacts in Thame village. This erosion and 
+deposition processes can also be clearly observed in Figure 2 
+(in Section 2) showing the gradient of river flow and maximum 
+width of flood impact along the river.  Erosion and scouring of 
+riverbeds and banks occurred in the narrow and steeper river 
+channel shown in Figure 2 with narrow flood width, while 
+sediment deposition took place in the wider and gentle valley 
+floor. Therefore, the event underscores the cascading nature 
+of hazards in GLOF incidents, where an initial trigger sets off a 
+chain reaction of subsequent hazards, intensifying the impacts 
+downstream. The region’s geological and geomorphological 
+characteristics play a critical role in this amplification process. 
+Recognising these factors and integrating them into development 
+planning is essential for implementing effective disaster 
+risk reduction measures, ultimately safeguarding mountain 
+communities from similar or more severe future disasters.
+
+--- Page 25 ---
+THAME VALLEY GLOF 2024    21
+Another key focus of the fieldwork was to assess 
+potential future risks in the valley, particularly those 
+posed by other glacial lakes. To evaluate these risks, 
+we analysed the geomorphological characteristics 
+of the lakes and their surroundings using drone 
+footage provided by the Sagarmatha Pollution 
+Control Committee (SPCC), high-resolution satellite 
+imagery, and on-site visual inspections. Although 
+we had planned to conduct a UAV survey of all the 
+five lakes during the field visit, this was not possible 
+due to persistent gusty winds and the challenging 
+terrain conditions. The findings for each lake are 
+summarized below:
+4.1 GL-5 (Upper Ngole Cho): Upper Ngole Cho is a 
+bedrock-dammed lake with a thin moraine layer 
+on top. It formed within a cirque valley, enclosed 
+by steep rocky slopes and glaciers on three sides —
+north, south, and west. Positioned at the snout of the 
+Thyanbo Glacier, the largest glacier in the catchment, 
+the lake is gradually expanding westward toward the 
+glacier snout. It still has the potential to extend up to 300 
+meters, reaching the base of the steep rocky hillside. 
+The glacier, precariously hanging on the steep slopes, 
+features well-developed crevasses, posing a high risk of 
+ice avalanches that could impact the lake (Image 10 and 
+Image 11). 
+In addition, the lake is highly susceptible to rock 
+avalanches, rockfalls, landslides, and debris flows 
+from the surrounding steep hillslopes and the adjacent 
+glaciated valley to the left (Image 10 to Image 12). 
+Given these multiple hazards, the lake is classified as 
+a moderate to high-risk. However, the moraine at the 
+lake’s outlet has already been washed away, leaving only 
+bedrock, which lowers the chances of a catastrophic 
+outburst. Instead, the lake is more likely to overspill, still 
+posing potential risks to downstream areas (Image 13).
+4. Understanding 
+Future Risks
+
+--- Page 26 ---
+22  THAME VALLEY GLOF 2024
+IMAGE 10: LEFT SIDE OF THE UPPER NGOLE CHO (GL-5) WITH 
+STEEP HILLSLOPE COVERING BOULDERS AND ROCK FRAGMENTS 
+ON TOP. DEBRIS AND TALUS DEPOSITS ON THE LEFT SIDE OF 
+THE PHOTO FROM ADJACENT STEEP GLACIATED VALLEY.  
+ |  PHOTO: SUDAN BIKASH MAHARJAN
+IMAGE 11: CALVING GLACIER ICE, GLACIERS ON STEEP 
+SLOPES, MASSIVE ROCKY HILLSLOPE WITH JOINTS AND 
+FRACTURES ON WESTERN SIDE OF THE GLACIAL LAKE.  
+ |  PHOTO: SUDAN BIKASH MAHARJAN
+Glacier
+Glacier
+Calving glacier ice
+Bedrocks – jointed 
+and fractured
+Massive rocky 
+hillslope with joints 
+and fractures
+Debris
+Scree – Boulders 
+and rock fragments
+Glacier
+Shattered 
+rocks
+
+--- Page 27 ---
+THAME VALLEY GLOF 2024    23
+IMAGE 12: DRONE FOOTAGE OF 17 OCTOBER 2024 SHOWING 
+THE ICEBERGS, CALVING GLACIER SNOUT, DEBRIS FROM THE 
+LEFT GLACIATED VALLEY AND STEEP MASSIVE ROCKY WALL 
+WITH FRACTURES AND JOINTS SURFACES  |  SOURCE: SPCC).
+IMAGE 13: OUTLET OF UPPER NGOLE GLACIAL LAKE 
+SHOWING FULLY OPEN CHANNEL ON THE BEDROCK.   
+|  PHOTO: SUDAN BIKASH MAHARJAN
+Previous 
+water mark
+Moraine - mixture of 
+boulders, gravel and 
+finer sediments
+Bedrock
+Bedrock
+Calving glacier 
+terminus
+Massive rocky wall with 
+joints and fractures
+Debris
+Glacier
+
+--- Page 28 ---
+24  THAME VALLEY GLOF 2024
+4.2 GL-4 Lower Ngole Cho
+Lower Ngole Cho is the end moraine-dammed glacial lake situated 
+at about 800 m away in a Southeast direction and over 200 m lower 
+elevation than Upper Ngole Cho. At present, the size of the lake has 
+significantly decreased to 0.02 km2 from 0.05 km2. It is not connected 
+with the immediate glaciers and mainly fed by spill-over water from 
+Upper Ngole Cho and seasonal snow melt (Image 14).  
+ As the lake is not connected with glaciers and its outlet is now 
+wider and well-defined, there is no chance of lake expansion. 
+Only the cascade event from Ngole Cho overspills could lead to 
+increased discharge downstream. And, the risk of another major 
+GLOF is relatively low at this point. Hence, we categorise this lake 
+as low risk.  
+IMAGE 14: PRESENT SITUATION OF LOWER NGOLE CHO SHOWING THE CLEAR MARK OF PREVIOUS WATER LEVEL AND FLOOD MARK FROM THE UPPER NGOLE CHO.  
+ |  PHOTO: TENZING CHOGYAL SHERPA
+Lateral 
+moraine
+Previous 
+water level
+Flood mark from 
+upper GL-5
+Breach
+
+--- Page 29 ---
+THAME VALLEY GLOF 2024    25
+4.3 GL-3 Parchemuche Cho:  The GL-3 (Parchemuche Cho) 
+lake, located southwest of Lower Ngole Cho (GL-4), is a shallow 
+lake formed in between the lateral moraines of two glaciers 
+feeding GL-2 (Homi Cho) and GL-4 (Lower Ngole Cho). The lake 
+is relatively stable due to substantial moraine material and high 
+freeboard (Image 15 and 16). Rockfalls and debris slides from 
+western slopes could potentially impact on lake however, there is 
+less chance of outburst due to high freeboard and high and thick 
+lateral moraine dam. Hence this is also a low-risk lake in terms of 
+outburst.
+IMAGE 15: VIEW FROM THE LEFT LATERAL MORAINE DAM OF THE GL-3 (PARCHEMUCHE CHO) SHOWING THE POTENTIAL DEBRIS SLIDE LOCATION.  |  PHOTO: SUDAN BIKASH 
+MAHARJAN
+Bedrock
+Debris
+GL-3 (Parchemuche Cho)
+Lateral 
+moraine
+Lateral 
+moraine
+Debris
+
+--- Page 30 ---
+26  THAME VALLEY GLOF 2024
+4.4  GL-2 Homey Cho
+This glacial lake located to the southwest of the breached 
+lake (Lower Ngole Cho), is an end-moraine-dammed lake 
+that experiences seasonal water-level fluctuations. The 
+outlet channel is well-defined, and the lake is somewhat 
+shielded from avalanche impacts due to its distance from 
+the glacier (Image 16). However, landslides on the lateral 
+and end moraine remain a concern, as these could trigger 
+an outburst under certain conditions, making this lake 
+susceptible to moderate risks of outbursts. 
+4.5 GL-1 Rindhi Cho
+This glacial lake is a supra-glacial lake located to the west of GL-2 (Homey Cho) and and 
+GL-3 (Parchamuche Cho). It is formed on the glacier’s surface and experiences seasonal 
+fluctuations. The lake has no visible outlet, suggesting that water either flows through an 
+internal channel or percolates through the moraine. As the moraine, still containing ice 
+masses as indicated by exposed ice cliffs, continues to melt under rising temperatures, 
+the moraine surface may subside, increasing the risk of landslides (Image 17). With 
+ongoing glacier retreat, the lake could continue to enlarge,  posing high risk of GLOF. The 
+present flood had also impacted the outer side of the moraine, and the slope movement is 
+continuing. Open to such high risks, this lake calls for more detailed geophysical study.
+IMAGE 16: DRONE FOOTAGE CAPTURED ON  17 OCTOBER 2024, SHOWING THE END-MORAINE-DAMMED HOMEY CHO WITH WELL-DEVELOPED OUTLET AND LANDSLIDES ON 
+THE RIGHT SIDE OF THE END MORAINE DAM  |  PHOTO: FOOTAGE FROM SAGARMATHA POLLUTION CONTROL COMMITTEE (SPCC). 
+GL-2 (Homey Cho)
+ GL-3 (Parchemuche Cho)
+Landslide
+End moraine
+Outlet
+
+--- Page 31 ---
+THAME VALLEY GLOF 2024    27
+IMAGE 17: DRONE FOOTAGE CAPTURED ON 17 OCTOBER 2024 SHOWS RHINDI CHO, WITH AN ICE CLIFF INDICATING THAT THE LAKE WAS FORMED ON THE GLACIER 
+SURFACE, AND AN EROSIONAL SCAR ON THE END MORAINE CAUSED BY THE RECENT FLOOD IMPACT.  |  PHOTO: FOOTAGE FROM SPCC
+GL-1 (Rindhi Cho)
+End moraine
+Ice cliff
+Erosion scars
+Glacier ice covered 
+with debris
+While the immediate risk of a large-scale GLOF from these lakes 
+is currently low, the region remains vulnerable to cascading 
+hazards. Factors such as glacial retreat, moraine instability, 
+and the potential for avalanches or rockfalls continue to pose 
+significant threats. Regular monitoring of these lakes and their 
+surrounding geomorphology is essential, as shifts in climate 
+conditions, ongoing geophysical processes and glacier dynamics 
+could exacerbate these hazards and increase the likelihood of 
+future GLOF events in the valley.
+
+--- Page 32 ---
+28  THAME VALLEY GLOF 2024
+The pre-event high-resolution satellite images 
+from Google Earth and post-event UAV images 
+captured during fieldwork in Thame Village, reveal 
+significant land-surface changes. Pre-event image 
+shows that Thame River has a braided pattern 
+starting from approximately 1 km upstream of the 
+village, where the valley floor widens and the slope 
+gradient decreases. Drainages from the southern 
+slopes also merge to form a single channel before 
+flowing through the centre of the village. The river 
+divides the village into two parts – the northern and 
+southern part. The northern part mostly consists of 
+settlement area including hotels, schools, houses and 
+agriculture lands. The southern part consists of the 
+Khumbu Hydropower intake, surge tank, helipad and 
+grazing grasslands. Another small seasonal drainage 
+branches in the northern foothills just below Thame 
+monastery, flowing along the northern foothills and 
+passes through the middle of the settlement area to 
+meet the main channel just before it bends southward 
+(Figure 9). In the lower section of the village, the river 
+merges and becomes incised and passes through the 
+glaciolacustrine deposits. Further downstream, it 
+bends southward through the end-moraine deposits 
+and turn eastward to join the Bhote Koshi River. 
+Post-event image and field observation reveal that the 
+flood spread from the point where the river forms the 
+braided pattern, covering up to 500 meters width of the 
+entire valley floor. The flood deposited a mix of large 
+boulders, gravel, and a relatively smaller quantity of 
+finer materials. During the event, coarse sediments 
+accumulated in the main channel before dispersing 
+into distributary channels and eventually covering 
+the entire valley (Figure 10 and Images 18–20). The 
+school and hotels located in the uppermost section 
+of the village were destroyed by the flood (Image 21). 
+Additionally, the floodwater overtopped the main 
+channel and diverted into the seasonal distributary 
+channel in the northern upper part of the village. This 
+caused severe damage to numerous houses, hotels, 
+agricultural land, and other infrastructure when it 
+flowed through the center of the settlement.
+5. Impact in 
+Thame Village
+
+--- Page 33 ---
+THAME VALLEY GLOF 2024    29
+Thame Monastery
+Thame Monastery
+Seasonal drianage
+Seasonal drianage
+Old lateral moraine
+Old lateral moraine
+End moraine 
+deposit
+Old lateral moraine
+Bhote 
+Koshi 
+Nadi
+Bhote 
+Koshi 
+Nadi
+Landslide
+Landslide
+Landslide
+Thame settlement
+Thame settlement
+Glacio-Lacustrine deposit
+Glacio-Lacustrine deposit
+Diversion channel 
+and pipeRockfall fragments on 
+the glacio-fluvial deposit
+Rocky slope with 
+talus and moraine 
+deposit at lower 
+slope
+Drainage from the 
+southern slopes
+Braided River Incised River
+Surge tank
+Surge tank Incised river 
+channel
+Intake
+Hydropower 
+Intake washout
+Recent sand deposits
+Disconnected 
+diversion channel
+Recent debris deposit 
+large boulders, cobbles, 
+and gravel Landslides, slumping and tension cracks
+Landslides, 
+slumping and 
+tension cracks
+FIGURE 9: PRE-EVENT SATELLITE IMAGE 
+FROM GOOGLE EARTH SHOWING THE 
+MORPHOLOGICAL FEATURES OF THAME 
+VILLAGE AND ITS SURROUNDINGS.
+FIGURE 10: ORTHOIMAGE FROM A UAV SURVEY SHOWING RECENT DEBRIS DEPOSITION, 
+LANDSLIDES, RIVERBANK SLUMPING, TENSION CRACKS, AND WIDENING AND INCISION OF THE 
+RIVER VALLEY, ALL AFFECTING INFRASTRUCTURES AND AGRICULTURAL LAND IN THAME VILLAGE.
+ORTHOMOSAIC IMAGE FROM UAV SURVEY BY – SUDAN BIKASH MAHARJAN AND TENZING 
+CHOGYAL SHERPA
+
+--- Page 34 ---
+30  THAME VALLEY GLOF 2024
+The excessive flow through the main channel completely washed 
+away the hydropower intake structures (Image 23). While coarser 
+sediments settled in the upper section of the village, the floodwaters 
+carrying finer sediments overtopped the main river channel in 
+southside and moved toward the surge-tank area (Image 18–22). 
+The surge tank itself experienced minimal impact, apart from the 
+accumulation of finer sediments transported from the intake site’s 
+connection channel and surface flow.
+The dissected flow converged in the lower section of the village, 
+channelling into a single mainstream. In this area, the flood passed 
+through glacio-lacustrine deposits composed of sand and silt, carving 
+further deeper into the incised V-shaped channel of the valley. The 
+high floodwaters further eroded the riverbed and banks, triggering 
+landslides, slumping, and subsidence on both sides of the river 
+(Image 24).
+These ground instabilities severely impacted the settlements on the 
+northern side, where many houses and hotels tilted, collapsed, and 
+developed large cracks on walls and surfaces. Tension cracks are 
+well developed on both sides of the riverbank extending up to 100 
+to 140 meters on both sides of the river. On the southern side, larger 
+landslides and significant ground slumping damaged the helipad and 
+electricity distribution poles. Extension of the tension cracks near the 
+hydropower surge tank poses a long-term risk to its stability.
+Further downstream, the river bends southward, causing severe 
+erosion and deeper channel incision. This triggered larger landslides 
+with ground slumping on both sides of the river. Notably, a massive 
+landslide measuring approximately 150 meters in length and width, 
+with a height of 60 to 90 meters, occurred on the eastern side of the 
+surge tank, posing another significant long-term risk to its stability 
+(Figure 10 and Image 18).
+Ultimately, the flood entered the Bhote Koshi Nadi, causing 
+extensive erosion to end-moraine deposits it passed through. 
+The flood incised the riverbed and cut into the toe of the side 
+slopes, triggering numerous landslides along both moraine slopes 
+throughout its course. These erosion and landslide processes have 
+left a trail of destruction leading back to Thame Village on the 
+northern slope. With persistent riverbed erosion and toe-cutting, 
+the steep valley walls on both sides remain highly susceptible to 
+further landslides at higher slope of moraine deposit (Image 25). 
+This ongoing instability poses an increased risk to the penstock 
+pipe of the hydropower facility, which lies on the southern slope.
+IMAGE 18: VIEW OF THAME VILLAGE AND THE UPSTREAM AREA FROM THE 
+TRAIL LEADING TO THE VILLAGE, SHOWING DEBRIS FAN DEPOSITS IN THE 
+UPPER SECTION, WITH THAME VILLAGE, AN INCISED RIVER CHANNEL, AND 
+LANDSLIDES IN THE FOREGROUND.  |  PHOTO: SUDAN BIKASH MAHARJAN
+Debris fan deposit
+Thame settlement
+Incised river channel 
+and landslidesLandslides
+
+--- Page 35 ---
+THAME VALLEY GLOF 2024    31
+IMAGE 19: VIEW FROM THE TRAIL TO THAME MONASTERY 
+TOWARD THAME VILLAGE, SHOWING DEBRIS DEPOSITION 
+AND ITS IMPACTS.  |  PHOTO: SUDAN BIKASH MAHARJAN
+IMAGE 20: CLOSER VIEW OF THE SETTLEMENTS IN THAME 
+IMPACTED BY THE FLOOD.  |  PHOTO: SUDAN BIKASH 
+MAHARJAN
+THAME VALLEY GLOF 2024    31
+
+--- Page 36 ---
+32  THAME VALLEY GLOF 2024
+IMAGE 21: THAME PRIMARY SCHOOL BUILDING DAMAGED 
+BY THE FLOOD.  |  PHOTO: TENZING CHOGYAL SHERPA AND 
+SUDAN BIKASH MAHARJAN
+IMAGE 22: COARSER SEDIMENT DEPOSITS IN THE 
+UPPER SECTION NEAR THAME VILLAGE, CONSISTING 
+MAINLY OF LARGE BOULDERS (UP TO 3 M IN 
+DIAMETER), COBBLES, AND GRAVELS, WITH A SMALLER 
+PROPORTION OF FINER SEDIMENTS  |  PHOTO: SUDAN 
+BIKASH MAHARJAN
+32  THAME VALLEY GLOF 2024
+
+--- Page 37 ---
+THAME VALLEY GLOF 2024    33
+IMAGE 23: KHUMBU HYDROPOWER INTAKE DAM 
+COMPLETELY WASHED OUT BY THE PRESENT FLOOD.  |  
+PHOTO: SUDAN BIKASH MAHARJAN
+Remnant of intake 
+structure
+THAME VALLEY GLOF 2024    33
+
+--- Page 38 ---
+34  THAME VALLEY GLOF 2024
+IMAGE 24: INCISED CHANNEL, LANDSLIDES, SLUMPING 
+AND TENSION CRACKS IN THE LOWER SECTION OF THE 
+THEME VILLAGES.  |  PHOTO: SUDAN BIKASH MAHARJAN
+IMAGE 25: VIEW OF THAME RIVER AT ITS 
+CONFLUENCE WITH THE BHOTE KOSHI NADI, 
+SHOWING A DEEPLY INCISED RIVERBED, 
+LANDSLIDES ALONG BOTH BANKS, A COLLAPSED 
+SECTION OF THE OLD TRAIL TO THAME VILLAGE, 
+AND THE ALIGNMENT OF THE PENSTOKE PIPE OF 
+KHUMBU HP POSITIONED ABOVE THE LANDSLIDE 
+ON THE RIGHT RIVERBANK SLOPE.  |  PHOTO: 
+SUDAN BIKASH MAHARJAN
+34  THAME VALLEY GLOF 2024
+Penstock pipe
+
+--- Page 39 ---
+THAME VALLEY GLOF 2024    35
+The present disaster in Thame village was caused 
+by the successive breaching of two glacial lakes 
+located 10 km upstream of the village. The first 
+breach occurred at Upper Ngole Cho due to a rock 
+avalanche from the steep (almost vertical) hillslope 
+on the left side of the lake. This impact generated 
+a powerful displacement wave that eroded a 4.5 
+m thick moraine on top of the bedrock dam. The 
+breach had a cascading effect on Lower Ngole 
+Cho, triggering a much larger breach that eroded 
+approximately 22 meters in height and up to 51 
+meters in width of the lake’s end moraine dam This 
+intensified the GLOF impact, leading to widespread 
+destruction downstream. 
+The flood transformed into a hyper-concentrated 
+flow, transporting debris over an 80-kilometer 
+stretch along Thame and Dudh Koshi River. The 
+Thyanbo Plain area, located 3 km downstream of 
+the lower lake, played a critical role in dissipating 
+the water-flow velocity and settling of the finer 
+sediments. However, temporary ponding and 
+subsequent breaches amplified the flood’s erosive 
+force, causing severe damage downstream. This 
+resulted in extensive erosion and landslides 
+along its path to Thame village, and massive 
+destruction of infrastructure such as hotels, schools, 
+agricultural lands, and the Khumbu Hydropower 
+intake in Thame Village. The event underscores 
+the vulnerability of the region to GLOF events 
+and highlights the urgent need for proactive risk 
+management and mitigation measures.
+The area around Upper Ngole Cho still remains 
+highly vulnerable to similar hazards, including 
+rock avalanches, debris flows, and ice avalanches. 
+The potential for future overflows from the Upper 
+Ngole Cho poses an ongoing threat to downstream 
+communities and infrastructure, necessitating urgent 
+attention. 
+Based on their physical characteristics and 
+surrounding environment, additional two lakes in 
+the basin are classified as moderate to high risk. 
+Rindhi Cho is categorised as high-risk due to its 
+significant seasonal fluctuations, absence of a visible/
+confined outlet, reliance on glacier ice for damming, 
+and frequent collapses of the surrounding ice cliffs. 
+Therefore, it is crucial to conduct detailed field 
+investigations, including geophysical surveys, to gain 
+deeper understanding of subsurface stability and 
+associated risks. Similarly, Homey Cho is classified 
+as moderate risk and requires detailed physical 
+investigation, including bathymetry surveys, to better 
+understand its risk level. 
+Thame Village suffered significant damage due to 
+massive sediment deposition in its upper areas, along 
+with severe incised erosion, land subsidence, and 
+numerous tension cracks along both sides of the river 
+in the lower part of the village. These impacts affected 
+houses, hotels, schools, and the hydropower intake 
+infrastructure.  Immediate measures are essential to 
+address the damage in Thame Village. Tension cracks 
+along the riverbanks in the lower part of the village 
+should be filled or protected from direct exposure to 
+floodwaters, rain, or snowmelt, which could seep into 
+6. Conclusions and 
+Recommendations
+
+--- Page 40 ---
+36  THAME VALLEY GLOF 2024
+the cracks and exacerbate subsidence. While filling these 
+cracks won’t stop subsidence entirely, it will help prevent 
+the rapid infiltration of water, reducing erosion and the 
+risk of riverbank collapse. Additionally, implementing 
+riverbank protection and erosion control measures along 
+the riverbanks of the glaciolacustrine deposit is highly 
+recommended to safeguard the village from significant 
+damage and prevent further subsidence and riverbank 
+collapse.    
+Additionally, the river flow should be channelised with 
+structural support, such as diversion berms, spurs and 
+check dams, starting approximately 1 km upstream of the 
+village, where the river flow begins to spread out. This will 
+help protect the village from future flooding events.
+To enhance understanding of the current sediment 
+deposition and evolving dynamics of the catchment, 
+high-resolution stereo-pair satellite images could be a 
+strong option for analysing and identifying morphological 
+changes and predicting sediment erosion patterns along 
+the river. This analysis can potentially support targeted 
+interventions for mitigating sediment-related risks. 
+The installation of hydrological and meteorological 
+monitoring stations is critical for generating real-time 
+information of the valley’s hydrological regime and 
+weather patterns in order to enable better flood-risk 
+assessment and development of early warning systems. 
+Alongside these monitoring efforts, robust river 
+channelisation and bank-protection strategies should 
+be implemented to reduce the impact of flooding and 
+safeguard critical areas.
+A comprehensive, long-term flood risk mitigation plan 
+must be developed for Thame Village, incorporating 
+structural measures such as levees and embankments, 
+as well as non-structural approaches like community 
+preparedness and emergency response strategies. This 
+plan will provide a roadmap for reducing vulnerability to 
+future flooding events.
+Finally, the use of ultra-high-resolution survey data from 
+this visit will be instrumental in designing a systematic 
+layout for infrastructure development particularly for 
+hydropower project and land use planning in Thame 
+Village. By integrating resilience considerations into the 
+design process, these initiatives can support sustainable 
+growth by ensuring long-term viability, environmental 
+protection and social well-being while minimising 
+exposure to natural hazards. Addressing these challenges 
+requires an integrated approach that balances immediate 
+actions with long-term planning to ensure the overall 
+safety and resilience of the region.
+
+--- Page 41 ---
+THAME VALLEY GLOF 2024    37
+Bajracharya, S. R. (2010). Glacial lake outburst flood disaster risk reduction activities in Nepal. International Journal 
+of Erosion Control Engineering, 3(1), 92–101.
+Bajracharya, S. R., & Mool, P. (2009). Glaciers, glacial lakes and glacial lake outburst floods in the Mount Everest 
+region, Nepal. Annals of Glaciology, 50(53), 81–86.
+Bajracharya, S. R., Maharjan, S. B., Shrestha, F., Sherpa, T. C., Wagle, N., & Shrestha, A. B. (2020). Inventory of 
+glacial lakes and identification of potentially dangerous glacial lakes in the Koshi, Gandaki, and Karnali River Basins of 
+Nepal, the Tibet Autonomous Region of China. Kathmandu, Nepal: International Centre for Integrated Mountain 
+Development (ICIMOD).
+Clague, J. J., & O’Connor, J. E. (2021). Glacier-related outburst floods. In P. T. Bobrowsky & H. R. Gokceoglu (Eds.), 
+Snow and ice-related hazards, risks, and disasters (pp. 467–499). Elsevier.
+Emmer, A., Allen, S. K., Carey, M., Frey, H., Huggel, C., Korup, O., ... & Yde, J. C. (2022). Progress and challenges 
+in glacial lake outburst flood research (2017–2021): A research community perspective. Natural Hazards and Earth 
+System Sciences Discussions, 1–34.
+ICIMOD. (2024). GLOF database of High Mountain Asia [Data set]. ICIMOD. https://doi.org/10.26066/RDS.1973283
+ICIMOD. (2023). Water, ice, society, and ecosystems in the Hindu Kush Himalaya: An outlook (P. Wester, S. Chaudhary, 
+N. Chettri, M. Jackson, A. Maharjan, S. Nepal, & J. F. Steiner [Eds.]). ICIMOD. https://doi.org/10.53055/ICIMOD.1028
+Iturrizaga, L. (2011). Glacier lake outburst floods. In V. P. Singh, P. Singh, & U. K. Haritashya (Eds.), Encyclopedia of 
+snow, ice and glaciers (pp. 381–399). Springer.
+Maharjan, S. B., Mool, P. K., Lizong, W., Xiao, G., Shrestha, F., Shrestha, R. B., ... & Baral, P. (2018). The status of 
+glacial lakes in the Hindu Kush Himalaya (ICIMOD Research Report 2018/1).
+Rounce, D. R., Watson, C. S., & McKinney, D. C. (2017). Identification of hazard and risk for glacial lakes in the 
+Nepal Himalaya using satellite imagery from 2000–2015. Remote Sensing, 9(7), 654.
+Sattar, A., Haritashya, U. K., Kargel, J. S., Leonard, G. J., Shugar, D. H., & Chase, D. V. (2021). Modeling lake 
+outburst and downstream hazard assessment of the Lower Barun Glacial Lake, Nepal Himalaya. Journal of 
+Hydrology, 598, 126208.
+7. References
+
+--- Page 42 ---
+38  THAME VALLEY GLOF 2024
+Shrestha, F., Steiner, J. F., Shrestha, R., Dhungel, Y., Joshi, S. P., Inglis, S., ... & Zhang, T. (2023). A comprehensive and 
+version-controlled database of glacial lake outburst floods in High Mountain Asia. Earth System Science Data, 15(9), 
+3941–3961.
+Veh, G., Korup, O., & Walz, A. (2020). Hazard from Himalayan glacier lake outburst floods. Proceedings of the National 
+Academy of Sciences, 117(2), 907–912.
+Vuichard, D., & Zimmermann, M. (1987). The 1985 catastrophic drainage of a moraine-dammed lake, Khumbu 
+Himal, Nepal: Cause and consequences. Mountain Research and Development, 7(2), 91–110.
+Wester, P., Mishra, A., Mukherji, A., & Shrestha, A. B. (Eds.). (2019). The Hindu Kush Himalaya assessment: Mountains, 
+climate change, sustainability and people (p. 627). Springer.
+Westoby, M. J., Glasser N.F., Brasington, J., Hambrey, M.J. , Quincey, D.J., & Reynolds, J.M. (2014) Modelling 
+outburst floods from moraine-dammed glacial lakes, Earth-Science Reviews, 134 (137-159). https://doi.org/10.1016/j.
+earscirev.2014.03.009.
+Yao, T., Bolch, T., Chen, D., Gao, J., Immerzeel, W., Piao, S., Su, F., Thompson, L., Wada, Y., Wang, L., Wang, T., Wu, 
+G., Xu, B., Yang, W., Zhang, G., &  Zhao, P. (2022) The imbalance of the Asian water tower. Nat Rev Earth Environ 3, 
+618–632. https://doi.org/10.1038/s43017-022-00299-4
+Zheng, G., Allen, S. K., Bao, A., Ballesteros-Canovas, J. A., Huss, M., Zhang, G., Li, J., Yuan, Y., Jiang, L., Yu, T., Chen, 
+W., & Stoffel, M. (2021). Increasing risk of glacial lake outburst floods from future Third Pole deglaciation. Nature 
+Climate Change, 11(5), 411–417. https://doi.org/10.1038/ s41558-021-01028-3
+
+--- Page 43 ---
+THAME VALLEY GLOF 2024    39
+The 2024 Thame Field mission, while successful, 
+faced several challenges that impacted the overall 
+fieldwork. These challenges included:
+• The strong winter winds that began as we 
+headed towards Thyangbo from Thame village. 
+The persistent gusts made navigating difficult, 
+pushing team members off balance, and 
+increasing the danger while traversing steep, 
+rocky terrain (Image 26). Additionally, the strong 
+winds blew sand and silt across the valley, 
+significantly reducing visibility and making 
+movement strenuous. These conditions also 
+prevented the UAV survey in Glacial Lake area 
+in Thame River valley, as the winds were too 
+intense for safe flight operations.  
+• Erosion caused by the GLOF event that made the 
+access routes to the lakes perilous. The route to 
+Upper Ngole Cho was difficult to navigate due 
+to the lack of a fixed path. The descent along the 
+moraine was hazardous, with loose rocks and snow 
+creating an unstable environment that posed safety 
+challenges (Image 27).
+• Limited preparation time for the expedition as the 
+mission was initiated on a short advance notice.  
+This compressed timeline made organising the 
+expedition, particularly the transport of scientific 
+equipment, highly challenging. The limited 
+preparation time impacted the coordination 
+of support staff and the availability of essential 
+and equipment, leading to logistical challenges, 
+particularly when transporting 100 kg of delicate 
+equipment by air. The team faced significant 
+difficulties during both outbound and return transit, 
+as the equipment had to be transported on multiple 
+flights, leading to longer-than-expected check-in 
+time in airport.
+A note on 
+challenges during 
+field visit
+IMAGE 26: GUSTY WIND BLEW SAND 
+DEPOSITS ACROSS THE THYANBO 
+OUTWASH PLAIN, MAKING IT DIFFICULT 
+TO NAVIGATE AND PROCEED TOWARD THE 
+GLACIAL LAKE AREA.  |  PHOTO: TENZING 
+CHOGYAL SHERPA
+IMAGE 27: DESCENDING FROM THE RIDGE 
+OF THE RIGHT LATERAL MORAINE TO 
+THE UPPER NGOLE CHO, NAVIGATING 
+THROUGH A STEEP, UNEVEN SURFACE OF 
+ICE LAYERS ON TOP OF THE MORAINE.   
+|  PHOTO: TENZING CHOGYAL SHERPA
+
+--- Page 44 ---
+40  THAME VALLEY GLOF 2024
+ICIMOD and its Regional Member Countries gratefully acknowledge the generous support of Austria, Norway, Sweden and Switzerland for 
+core and programme funding, and the Adaptation Fund, Aerospace Information Research Institute of the Chinese Academy of Sciences, Asian 
+Development Bank, Australia, Canada’s International Development Research Centre, Carleton University, Finland, Germany, Global Affairs 
+Canada, Global Biodiversity Information Facility, Japan’s Sasakawa Peace Foundation, Oxfam Novib, the United Kingdom, United Nations 
+Environment Programme, and United Nations Development Programme and the World Bank Group for project funding.
+© ICIMOD 2025 International Centre for Integrated Mountain Development
+GPO Box 3226, Kathmandu, Nepal
+T +977 1 5275222 | E info@icimod.org | www.icimod.org

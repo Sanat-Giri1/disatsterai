@@ -1,0 +1,8 @@
+field benchmark data with the national WGS 1984 data set (Tsho Rolpa and Thulagi). It is hoped that this will ensure that 
+future work can be tied to the reference benchmarks employed in the present study when the differential global positioning 
+system (dGPS) is not available or not used. The ellipsoidal elevation data obtained from differential calculation of dGPS were 
+corrected by geoid adjustments, which were different for the various geographical locations as per the correction factors of 
+national geodetic survey departments. The WGS 1984 benchmarks for Tsho Rolpa (T1) and Thulagi (G16) were determined 
+by taking several repeat observations and using the mean value. The accuracy of the measured vertical position after repeat 
+observations over three to four hours (battery constraints in cold, high altitudes > 4000m) for several days was two to three 
+metres, whereas the accuracy of the horizontal position was 1-1.5 m for single frequency L1.

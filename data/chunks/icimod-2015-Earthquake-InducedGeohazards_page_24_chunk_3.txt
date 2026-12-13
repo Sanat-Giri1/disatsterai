@@ -1,0 +1,107 @@
+project was hit by landslides and much of the access road to the dam was washed away.
+9
+5
+7
+1
+3
+4 62 8
+10
+12 11
+GORKHA
+KASKI
+MUSTANG
+MANANG
+SINDHULI
+SOLUKHUMBU
+DOLAKHA
+CHITAWAN
+PARSA
+DHADING
+BARA
+TANAHU
+PALPA
+MAKWANPUR
+MYAGDI
+LAMJUNG
+RASUWA
+NAWALPARASI
+SINDHUPALCHOK
+KHOTANG
+DOLPA
+RAMECHHAP
+BHOJPUR
+NUWAKOT
+SYANGJA
+SARLAHI
+KAVREPALANCHOK
+PARBAT
+OKHALDHUNGA
+RAUTAHAT
+UDAYAPUR
+BAGLUNG
+GULMI
+LALITPUR
+K
+BHAKTAPUR
+ATHMANDU
+Sunkoshi Nadi
+Rapati Nadi
+Trishuli Nadi
+Seti Nadi Kali Gandaki Nadi
+Kamala Nadi
+87°0'E
+87°0'E
+86°0'E
+86°0'E
+85°0'E
+85°0'E
+84°0'E
+84°0'E
+29°0'N
+29°0'N
+28°0'N
+28°0'N
+27°0'N
+27°0'N
+Legend
+Hydropower
+River
+17 Districts
+District boundary
+Country boundary
+±
+0 5025 km
+Damaged Hydropower
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Ankhu Khola
+Baramchi Khola
+Bhairab Kunda
+Lower Chaku
+Mailung Khola
+Middle Chaku
+Radhi Khola
+Sipring Khola
+Siuri Khola
+Sun Koshi
+Upper Bhote Koshi
+Upper Hadi Khola
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+ID Name of Project

@@ -1,0 +1,57 @@
+SYANGJA
+SARLAHI
+KAVREPALANCHOK
+PARBAT
+OKHALDHUNGA
+RAUTAHAT
+UDAYAPUR
+BAGLUNG
+GULMI
+LALITPUR
+K
+BHAKTAPUR
+ATHMANDU
+Sunkoshi Nadi
+Rapati Nadi
+Trishuli Nadi
+Seti Nadi Kali Gandaki Nadi
+Kamala Nadi
+87°0'E
+87°0'E
+86°0'E
+86°0'E
+85°0'E
+85°0'E
+84°0'E
+84°0'E
+29°0'N
+29°0'N
+28°0'N
+28°0'N
+27°0'N
+27°0'N
+Legend
+9 Landslide dam
+River
+17 Districts
+District boundary
+Country boundary
+±
+0 5025 km
+List of landslide dam
+Id Location
+1 Pisang village, Marsyangdi River
+2 Bhratang village, Marsyangdi River
+3 Bhratang village, Marsyangdi River
+4 Nache village, Dona Khola 
+5 Prok village, Tom Khola
+6 Lho Bazaar, Budhi Gandaki River
+7 Chaku village, Sun Koshi River
+8 Sikharbesi village, Tadi River
+9 Ramche village, Trishuli River 
+10 Ghyachok, Daraudi River  
+11 Samagaun, Budhi Gandaki River
+12 Chongsecun, Trishuli River 
+13 Haku, Trishuli River
+14 Baisari village, Kali Gandaki River
+Figure 16: Location of stretches of road damaged by earthquake-induced landslides

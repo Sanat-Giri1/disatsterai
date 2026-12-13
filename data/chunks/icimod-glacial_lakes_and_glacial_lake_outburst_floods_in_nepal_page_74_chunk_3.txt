@@ -1,0 +1,9 @@
+Survey Department of Nepal, and satellite images.
+The 2009 field survey provided data about the lakes including the surface area, maximum depth, and top and bottom 
+elevations, and information about moraine dams including the inside/outside slope, dam length and width, unit weight of 
+dam material, porosity, diameter of particles (d90, d50 and d30, at 90, 50, and 30% finer on the grain size distribution 
+curve), and internal friction angle (f). Manning's roughness coefficient n of the outer core of the dam was estimated. 
+Socioeconomic information was obtained from field interviews. 
+A digital elevation model (DEM) of the study area was prepared; the Hec-GeoHMS modelling package was used to fill 
+sinks and generate rivers for input into cross sections, flow lines were exported to AutoCAD and cross sections imported 
+back to ArcView GIS. Data were exported to HecRAS for pre-processing. The top width and elevation were input into BOSS

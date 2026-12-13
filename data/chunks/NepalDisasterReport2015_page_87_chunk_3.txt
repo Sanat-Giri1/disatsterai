@@ -1,0 +1,55 @@
+Disasters 2013 2014
+Drowning 7 8
+Wind Storm 3 3
+Heavy rainfall 5 5
+High Altitude 0 1
+Air Crash 1 14
+Boat Capsize 7 8
+Avalanche 7 10
+epidemic 4 11
+Cold wave 2 0
+Total 36 60
+Source: Ministry of Home Affairs
+Table 13: Comparison of Human Death 
+by Other Disasters in 2013 and 2014 
+Months 2013 2014
+January 20 14
+February 22 19
+March 34 12
+April 37 35
+May 21 45
+June 95 46
+July 77 35
+August 73 150
+september 57 60
+october 10 68
+November 4 3
+December 10 0
+Total 460 487
+Source: Ministry of Home Affairs
+NepAl DisAster report 2015 57
+ 
+14 19 12
+35 45 46 35
+150
+60 68
+3 0
+20 22
+34 37
+21
+95
+77 73
+57
+10 4 100
+20
+40
+60
+80
+100
+120
+140
+160
+2014 2013
+Figure 16
+Comparison of Human Death by Other 
+Disasters in 2013 and 2014

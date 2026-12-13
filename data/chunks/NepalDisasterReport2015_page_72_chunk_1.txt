@@ -1,0 +1,22 @@
+NepAl DisAster report 201542 NepAl DisAster report 2015 43
+Table 3: Human Deaths by Major Disasters by Month in 2013 
+Months Epidemic Flood Landslide Thunderbolt Fire Drowning
+January 0 0 0 5 14 0
+February 0 0 1 13 6 0
+March 0 0 10 20 4 0
+April 0 0 0 25 9 0
+May 0 0 1 11 5 0
+June 0 28 35 29 1 0
+July 0 47 17 11 1 0
+August 0 34 14 18 4 0
+september 4 21 6 13 2 5
+october 0 2 2 1 0 2
+November 0 0 0 0 4 0
+December 0 0 1 0 9 0
+Total 4 132 87 146 59 7
+Source: Ministry of Home Affairs
+Figure 2 and table 3 show the trend of human deaths by months in the year 2013 where we 
+can find that most people were killed by flood and landslide between the months of June 
+to september. thunderbolt killed people from the month of January to october. Maximum 
+people were killed by thunderbolt in the months of February, March, April, June, July, August 
+and september. Fire caused human casualties mostly in the months of January, April, May,

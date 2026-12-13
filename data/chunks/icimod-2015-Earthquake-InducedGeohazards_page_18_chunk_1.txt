@@ -1,0 +1,39 @@
+10
+The Impact of Nepal’s 2015 Gorkha earthquake-induced geohazards
+Table 3: Number of VDCs and percentage of households affected by earthquake-induced landslides and 
+debris flows
+Number of affected VDCs
+District
+Total Percentage of households affected
+No. % of district <10 10–24 25–49 50–75 >75
+Dhading 29 58 19 7 2 1 0
+Dolakha 27 52 4 18 4 1 0
+Gorkha 34 51 18 8 4 2 2
+Rasuwa 13 72 7 2 1 1 2
+Sindhupalchok 53 67 13 16 16 4 4
+Total 156 61 51 27 9 8
+VDCs with more than 50% of households affected: 
+Dhading:  Tipling 
+Dolakha:  Gaurishankar 
+Gorkha:  Kashigaon, Keraunja, Laprak, Lapu 
+Rasuwa:  Langtang, Goljung, Dandagaon 
+Sindhupalchok: Bhotang, Dhuskun, Ramche, Tatopani, Attarpur, Gunsa, Mahankal, Thakani 
+Affected households (in %)
+No household affected
+0.01 – 25.00
+25.01 – 50.00
+50.01 – 100.00
+Data not available
+85°E 86°E
+85°E 86°E
+28°N
+28°N
+0 10 20 40 60km
+Gorkha
+China
+Rasuwa
+Nuwakot
+Dhading
+Sindhupalchok
+Dolakha
+Ramechhap

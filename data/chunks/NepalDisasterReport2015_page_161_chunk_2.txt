@@ -1,0 +1,28 @@
+15 21-Mar Khotang Chisapani-9 thunderbolt 1 2 1
+16 24-Mar saptari tikuliya-9 Fire 15
+17 26-Mar Morang Govindapur-1 Fire 97
+18 29-Mar sunsari simariya-9 Fire 12
+19 31-Mar rolpa Ghodagaun-2 Fire 1 6
+20 1-Apr saptari Bagaduwa-3 Fire 40
+21 3-Apr Kaski lekhnath-11 Boat 
+Capsize
+3 2 3
+22 4-Apr siraha Fulkahakatti-1 Fire 4 14
+23 5-Apr Bara inarwamala-2 Fire 25
+24 8-Apr saptari Mainashreeharsabahu-3 Fire 24
+25 12-Apr sindhuli Kalpabriskhya-4 Fire 1 14
+26 13-Apr parsa Mirjapur-2,3 Fire 39
+27 13-Apr rautahat Basbitti-9, 
+raghunath-3,4
+Fire 82
+28 13-Apr parsa Dhore-2,8 Fire 172
+29 14-Apr saptari Nilathi-6 Fire 25
+30 15-Apr sindhupalchowk thokarpa-7,8,9 thunderbolt 1 3
+31 16-Apr Banke Holiya-3 Fire 37
+32 17-Apr Bardiya Belawa-7 Fire 250
+33 1-May surkhet Neta-5 Fire 1 16
+34 4-May saptari Joganiya-7 Fire 39
+35 9-May Myagdi ramche-1 thunderbolt 1 7
+36 12-May Bara sukipathara-1 Wind Storm 2 2
+37 15-May Mustang Marpha-5 Air Crash 22
+38 5-Jun taplejung thumkima-4,6 landslide 7 4 3

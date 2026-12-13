@@ -1,0 +1,13 @@
+to provide adequate products to the national 
+hydrometeorological agencies to support 
+and enhance national flood forecasting and 
+warning services. the model includes 86 
+sub-catchments with 21 nodes for calibration 
+and validation as illustrated in Figure 5. out 
+of the 86 subcatchments 10 are in Nepal 
+which includes the subbasins of Karnali, 
+Narayani and Koshi.  the modelling system 
+is based on historical data for calibration 
+and validation so that extreme events that 
+Figure 5 Regional flood outlook in the Ganges Brahmaputra basin
+NepAl DisAster report 2015124

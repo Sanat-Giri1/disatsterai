@@ -1,0 +1,10 @@
+operational. It should either be repaired or a new one installed (see chapter 10). EWS systems should also be installed 
+for Imja Tsho and Thulagi Lake. Low cost EWSs (e.g., code division multiple access-CDMA) should be simple enough 
+for operation and maintenance by the local communities. GLOF sensing and warning systems should give sufficient 
+time for response. Awareness-raising in the local communities about the hazard and necessary response is essential. 
+This recommendation was made by local, research, and government participants during the workshops and the field 
+investigations.
+Detailed risk assessment
+The results of the field investigations were used in modelling experiments to determine more accurately the likelihood of a 
+GLOF event occurring and the potential for downstream impacts. These detailed assessments are discussed in the following 
+two chapters.

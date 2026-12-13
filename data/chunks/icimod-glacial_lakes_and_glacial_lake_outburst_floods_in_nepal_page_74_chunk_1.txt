@@ -1,0 +1,20 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+64
+Table	8.1:		Geometrical and dam material properties of Tsho Rolpa, Thulagi Lake, and Imja Tsho
+S. No. Parameters Unit Tsho Rolpa Thulagi Lake Imja Tsho
+1 Lake surface area sq.km 1.53 0.94 1.01
+2 Lake	maximum	depth metre (m) 133.5 79.5 96.50
+3 Dam	top	elevation metre (masl) 4546 4044 5010
+4 Dam	bottom	elevation metre (masl) 4526 4024 4990
+5 Dam	inside	slope 1:z 1:4 1:4.5 1:2
+6 Dam	outside	slope 1:z 1:3 1:5 1:4
+7 Dam	crest	width metre (m) 50 20 50
+8 Dam	crest	length metre (m) 315 305 275
+9 Diameter	of	90%	finer	particle	(d90) millimetre (mm) 300-600 200-400 800
+10 Diameter	of	50%	finer	particle	(d50) millimetre (mm) 10#	(5-15) 20#	(30-60) 20#(10-30)
+11 Diameter	of	30%	finer	particle	(d30) millimetre (mm) 1-4 1-4 2
+12 d90/d30  225# 150# 400#
+13 Unit	weight	(γ) kN/m3 18#	(17-20) 18#	(17-20) 18
+14 Porosity % 30#	(25-35) 30#	(25-35) 30
+15 Internal	friction	angle	(Ø) degree 35#	(30-40) 35#	(30-40) 38
+16 Cohesiveness	(c) 	kN/m3 0 0 0

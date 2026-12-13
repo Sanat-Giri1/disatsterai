@@ -1,0 +1,42 @@
+0								0.5					1						1.5						2						2.5					3						3.5					4						4.5						5		
+6000
+5000
+4000
+3000
+2000
+1000
+0
+Discharge (cu.m/s)
+DISCHARGE�(Cu.m/s)Discharge (cu.m/s)
+c)	Imja	Tsho
+Time (hrs)
+0														0.5											1												1.5												2												2.5												3
+Time (hrs)
+Discharge (cu.m/s)
+5000
+4500
+4000
+3500
+3000
+2500
+2000
+1500
+1000
+500
+0
+Discharge (cu.m/s)
+b) Thulagi Lake
+DISCHARGE�(Cu.m/s)
+0.4													0.9													1.4													1.9													2.4													2.9						
+Time (hrs)
+7000
+6000
+5000
+4000
+3000
+2000
+1000
+0
+Discharge (cu.m/s)
+Discharge (cu.m/s)
+a)	Tsho	Rolpa

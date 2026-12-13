@@ -1,0 +1,38 @@
+Baramchi Khola
+Bhairab Kunda
+Lower Chaku
+Mailung Khola
+Middle Chaku
+Radhi Khola
+Sipring Khola
+Siuri Khola
+Sun Koshi
+Upper Bhote Koshi
+Upper Hadi Khola
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+ID Name of Project
+Figure 13: Location of hydropower projects affected by earthquake-induced landslides and rock fall
+Table 9: School buildings damaged and vulnerable 
+due to earthquake-induced landslides
+District No. of 
+affected 
+schools
+Damaged Vulnerable 
+Dolakha 2 NA 2
+Gorkha 1 NA 1
+Lalitpur 2 NA 2
+Lamjung 5 2 3
+Nuwakot 1 1 NA
+Rasuwa 5 3 2
+Sindhupalchok 6 2 4

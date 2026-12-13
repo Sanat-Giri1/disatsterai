@@ -1,0 +1,14 @@
+finance 5,015 26,890 31,905 20,937 10,969 - 
+infrastructure sectors 52,460 14,323 66,783 17,281 49,502  
+electricity 17,807 3,435 21,242 15,569 5,673 - 
+Communications 3,610 5,085 8,695 1,712 6,983  
+Community Infrastructure 3,349 - 3,349 - 3,349 - 
+transport 17,188 4,930 22,118 - 22,118  
+Water and Sanitation 10,506 873 11,379 - 11,379 - 
+Cross-Cutting issues 51,872 1,061 52,933 1,755 51,178 - 
+Governance 18,757 - 18,757 - 18,757 - 
+disaster risk reduction 155 - 155 - 155 - 
+environment  and forestry 32,960 1,061 34,021 1,755 32,267  -
+Total 517,434 189,027 706,461 540,362 166,100 17,124 
+Total (Us$ million) $5,174 $1,890 $7,065 $5,404 $1,661 $171
+Source: Estimations by PDNA Team

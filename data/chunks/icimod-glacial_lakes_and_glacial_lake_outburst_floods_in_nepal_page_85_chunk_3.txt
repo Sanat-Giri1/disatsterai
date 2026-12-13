@@ -1,0 +1,26 @@
+flood
+Maximum Modelled 
+flood
+Maximum GLOF in 
+1981
+Maximum
+Households
+No of households living inside 
+flood-prone area 360 710 142 331 132 298 731 2,100
+No of households having property 
+inside flood-prone area 715 801 280 835 41 339 135 419
+Total 1,075 1,511 422 1,166 173 637 866 2,519
+Population
+No of people living inside flood-
+prone area 1,928 3,481 680 1,604 700 1,690 4,937 13,873
+No of people having property 
+inside flood-prone area 3,856 4,281 1,305 3,579 253 2,118 845 2,440
+Total 5,784 7,762 1,985 5,183 953 3,808 5,782 16,313
+Houses
+No	of	‘pakki’	houses 59 238 85 200 77 195 248 586
+No	of	‘kachchi’	houses 386 570 60 130 48 103 483 1,527
+Total 445 808 145 330 125 298 731 2,113
+Land
+Area	of	khet	land	(ropani) 5,340 5,420 478 2,227 219 1,371 556 2,006
+Area	of	bari	land	(ropani) 835 2,002 48 314 421 774 155 1,265
+Total 6,175 7,422 526 2,541 640 2,145 711 3,271

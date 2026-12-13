@@ -1,0 +1,10 @@
+of 18 cumecs measured by the automatic weather station in 1993-94. The maximum and minimum discharge values 
+measured from 1-12 Sept 2009 during the field investigation were 3.54 and 1.89 cumecs.
+The derived empirical relationship (rating equation) between the lake-water level and the measured discharge was 
+Q = Exp (4.428) x (H-H0)1.655 
+where, Q is the discharge in cumecs, H is the final height (water-level gauge) in m, and H0 is the initial height (water-level 
+gauge) in m.
+Geophysical investigation
+An initial electrical resistivity exploration by WECS detected the existence of dead-ice blocks covered by debris at or near the 
+surface of the end moraine (WECS 1995b). Later measurements showed that the dead ice had since melted down to a level 
+at least 5 to 10 m below the surface (RGSL 2000, DHM 2003a, 2003b).

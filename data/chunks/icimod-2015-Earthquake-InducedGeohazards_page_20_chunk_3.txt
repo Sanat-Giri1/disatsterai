@@ -1,0 +1,17 @@
+Table 6: Value of elements exposed to expansion or reactivation of the earthquake-induced landslides
+Landslide, District People
+Monetary value of property and infrastructure at risk (USD) 
+Houses Livestock Land Infrastructure Total
+Galchhina, Dhading 44 44,117 2,941 24,509 18,627 90,196
+Mailung, Dolakha 9 9,803 2,254 98,039 899,019 1,009,115
+Kulgaun, Gorkha 54 117,647 10,588 14,705 1,960 144,900
+Jharlang, Nuwakot 90 117,647 30,686 392,156 15,686 556,175
+Ghyapche, Ramechhap 175 2,745 54,411 254,901 116,666 428,723
+Ramche, Rasuwa 180 58,823 39,215 264,705 12,745 375,488
+Marming, Sindhupalchok 45 68,627 980 0 98,529 168,136
+Total 597 419,411 141,075 1,049,015 1,163,232 2,772,743
+Average 85 59,916 20,154 149,859 166,176 396,106
+Per cent   15.1 5.1 37.8 42.0 100
+Table 5: Percentage of earthquake-induced landslides in each district threatening different sectors
+Sectora Dhading Dolakha Gorkha Nuwakot Ramechhap Rasuwa Sindhupalchok Total
+Forest 84 60 92 99 54 99 89 81

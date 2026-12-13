@@ -1,0 +1,5 @@
+Land
+Area	of	khet	land	(ropani) 5,340 5,420 478 2,227 219 1,371 556 2,006
+Area	of	bari	land	(ropani) 835 2,002 48 314 421 774 155 1,265
+Total 6,175 7,422 526 2,541 640 2,145 711 3,271
+Note: pakki	=	permanent,	kachchi	=	temporary,	khet	=	irrigated	land,	bari	=	rainfed	land,	ropani	=	unit	of	area	(1	ropani	=	0.0509	ha)

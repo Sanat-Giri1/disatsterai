@@ -1,0 +1,13 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+56
+Figure	7.15:  The steep Thulagi outlet flowing through a narrow valley, 17 July 2009
+The empirical relationship (rating equation) derived between the lake-water level and the discharge measured at the Dona 
+Khola was:
+Q = Exp (2.996) x (H-H0)1.223
+where Q is the discharge in cumecs, H is the final height (water-level gauge) in m, and H0 is the initial height (water-level 
+gauge) in m. 
+Geophysical investigation 
+An electric resistivity survey indicated the presence of dead ice in the southeastern part of the end moraine damming the lake. 
+The debris-covered segment of the terminal moraine was reported to consist of a 100 m thick body of ice. The shallowest 
+depth for dead ice was about 5- 8 m on the southeast side (DHM 1997; Hanisch et al. 1998; Pant and Reynolds 2000). 
+The GPR survey during the current field investigation showed that the end and lateral moraines of the lake were made up of

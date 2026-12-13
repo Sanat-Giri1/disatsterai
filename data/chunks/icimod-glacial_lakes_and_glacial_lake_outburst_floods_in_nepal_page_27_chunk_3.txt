@@ -1,0 +1,23 @@
+Basin name Sub-basin name
+Koshi
+1.	Tamor
+2.	Arun
+3.	Dudh	Koshi
+4.	Likhu
+5.	Tama	Koshi
+6.	Sun	Koshi
+7.	Indrawati
+Gandaki
+1.	Trishuli
+2.	Budhi	Gandaki
+3.	Marsyangdi
+4.	Seti
+5.	Kali	Gandaki
+Karnali
+1.	Bheri
+2.	Tila
+3.	Mugu
+4.	Humla
+5.	Kawari
+6.	West	Seti
+Mahakali 1.	Mahakali

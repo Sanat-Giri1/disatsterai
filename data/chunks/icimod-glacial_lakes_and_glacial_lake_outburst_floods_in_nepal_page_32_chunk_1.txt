@@ -1,0 +1,11 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+22
+Materials and Tools
+Landsat satellite images (World Geodetic System 1984, i.e., ‘WGS 84’ projection) from 2005/06 were used as the basic 
+source of data for developing the present mapping and inventory work. These images can be downloaded freely from the 
+United States Geological Survey (USGS) and Global Land Cover Facility (GLCF). Satellite images from 2000 and 2001 
+had to be used for a small area of the Mahakali basin because there were no cloud- and snow-free images available for any 
+date after 2001.
+Information on the elevation of the glacial lakes was derived from the Shuttle Radar Transmission Mission Digital Elevation 
+Model (SRTM DEM) and Advanced Space-borne Thermal Emission and Reflection Radiometer (ASTER) Global DEM. This 
+data source was used to detect the boundaries of glacial lakes and to help classify them. Google Earth satellite images were

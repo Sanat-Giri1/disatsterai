@@ -1,0 +1,8 @@
+instability, at least in most cases, will require detailed glaciological and geotechnical field investigation (Ives et al. 2010).  
+As explained above, any attempt to predict the timing and magnitude of GLOF events is problematic. Determining priorities 
+for action to reduce the degree of hazard must also be approached with caution. Because of these difficulties no formal 
+statistical attempt was made to establish the degree of probability of catastrophic lake discharge, and it is not feasible to 
+calculate a unique value to provide a ranking for the implementation of mitigation measures and early warning systems. 
+Rather, the approach taken here was to review several parameters individually and then consider them together. They include 
+the volume of water which could be released; the position of the associated glacier with respect to the lake; the outflow 
+capacity of the lake and the probability for overtopping; the presence of hanging glacier and/or rock falls and other triggers;

@@ -1,0 +1,10 @@
+back to ArcView GIS. Data were exported to HecRAS for pre-processing. The top width and elevation were input into BOSS 
+DAMBRK as breach definition, and lake and moraine dam parameters were input into NWS Breach for dam break analysis: 
+breach hydrographs were generated based upon this (Figure 8.1). The breach hydrographs generated from NWS Breach 
+were routed to BOSS DAMBRK for hydrodynamic flood routing. 
+The computer applications used for modelling watershed boundaries, river flow, and basin and river properties included 
+ArcGIS/ArcView, HEC-GeoHMS; HEC-HMS; HEC-GeoRAS was used to acquire geometric data sets from the digital terrain 
+model; and NWS-BREACH, BOSS DAMBRK, HECRAS, and AutoCAD/RiverCAD were used for GLOF modelling. 
+Input Parameters for the Dam-breach Model 
+The physical parameters of dams derived from field investigations and other sources were used to simulate breaching. The 
+dam geometry and properties of dam material are given in Table 8.1.

@@ -1,0 +1,10 @@
+potentially posing a risk of a GLOF. 
+Monitoring
+Monitoring GLOF hazard levels requires a multi-staged, interdisciplinary approach using multi-temporal data sets. Key 
+indicators include changes in the lakes and their impoundments which should be observed using different data sets at 
+varying time scales to evaluate glacier hazard and stability of moraine dams. A considerable amount of information can be 
+derived using remote sensing approaches to identify changes in lake size, and flight observation with small format cameras 
+to observe lakes more closely. Monitoring of critical lakes may require direct periodic observation. To be effective, this 
+should be carried out in cooperation with all stakeholders: communities, government departments, institutions, agencies, and 
+broadcasting media, and others. 
+An automated monitoring system has been set up for Imja Tsho in partnership with DNPWC in Nepal, AIT in Thailand, and

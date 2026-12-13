@@ -1,0 +1,8 @@
+to the maximum calculated flood level, and a secondary one of slope failure that extends beyond the flood level depending 
+upon the geology and materials in the river bed and its surroundings. Failures from past GLOFs were reported to extend up 
+to 35 m above the river bed in areas where slopes were steep and unstable. Accordingly, the flood hazard zone is in two 
+distinct parts: the ‘modelled flood level’, derived from numerical analysis of the hydrological model (dam-break model), and 
+the ‘maximum affected level’, covering the area along the river bank up to 35 m above the river bed.
+A vulnerability assessment was carried out for each of the three lakes and their downstream areas. The main objective was 
+to obtain a systematic assessment based on past records, flood modelling, and interaction with local key stakeholders. The 
+specific objective was to identify and quantify the elements exposed to risk, assess their vulnerability in terms of recovery

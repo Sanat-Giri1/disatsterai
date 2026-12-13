@@ -1,0 +1,5 @@
+District level (nPr million) Central level (nPr million) Total (nPr million)
+Immediate term 86 109 195
+Intermediate term 1,150 197 1,348
+medium term 7,171 5,977 13,147
+Total needs 8,407 6,283 14,690

@@ -1,0 +1,14 @@
+metres, whereas the accuracy of the horizontal position was 1-1.5 m for single frequency L1. 
+The dGPS instrument was used to carry out survey work using the WGS 1984 coordinates with the advantage that these 
+can be referred to and compared in future survey work using common national coordinates. However, the available 
+topographical maps from the Survey Department of Nepal 
+are based on national coordinates, which differ from the 
+WGS 1984 survey. Work with the ‘total station’ was 
+faster and more reliable (with an accuracy of one second). 
+Observations with the dGPS took longer as there were 
+constraints due to the battery draining within 3 to 4 hrs 
+in the cold narrow valleys and an insufficient number of 
+satellites being available during periods of observation. 
+When elevation differences between two benchmarks 
+were calculated using dGPS, the accuracy of the relative 
+height of the benchmarks improved to 0.5 m.

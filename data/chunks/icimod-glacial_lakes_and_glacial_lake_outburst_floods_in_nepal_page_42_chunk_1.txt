@@ -1,0 +1,11 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+32
+Physical parameters
+The key physical parameters applied in the ranking were changes in the boundary conditions of the associated glaciers 
+(frontal retreat and thinning) and the lakes (enlargement) over time, and the distance between the lake and the glacier: 
+whether the two were in contact, close, or less than 1500 m apart. Lakes farther than 1500 m from their associated glaciers 
+were not considered potentially dangerous. The rating of the moraine dams included height, width, and steepness. Steepness 
+was rated as follows: very steep (>45 degrees), steep (25 to 45 degrees), or gentle (<25 degrees). Surroundings of the lake 
+area included factors such as possible rock or debris slides, hanging glaciers, and potential avalanche paths. 
+Socioeconomic parameters
+The socioeconomic parameters included the size of downstream settlements (small, <10 houses; medium, 10 to 50 houses;

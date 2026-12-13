@@ -1,0 +1,33 @@
+Table 5: Animal Loss by Disasters in 2013 (in Num-
+ber and Percentage)
+Disasters Deaths (No.) Deaths (%)
+Fire 613 40
+thunderbolt 547 36
+landslide 148 10
+Flood 131 9
+Heavy rainfall 66 4
+Avalanche 30 2
+Total 100 1535
+Source: Ministry of Home Affairs
+Figure 5
+ 
+613
+547
+148
+131
+66
+30
+Fire Thunderbolt Landslide Flood Heavy Rainfall Avalanche
+Animal Loss by Disaster in 2013 (in Number)
+Figure 6
+ 
+2689
+66 209 68 43 4 378
+0
+500
+1000
+1500
+2000
+2500
+3000
+Housesand Cattle Shed Damaged and Destroyed in 2013

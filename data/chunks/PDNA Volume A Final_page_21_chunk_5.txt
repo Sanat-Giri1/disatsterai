@@ -1,0 +1,9 @@
+transport                                    28,185                                      282 4.2%
+Water and Sanitation                                    18,106                                      181 2.7%
+Cross-Cutting issues                                    71,873                                      719 10.7%
+Governance                                    18,442                                      184 2.8%
+disaster risk reduction                                      8,204                                        82 1.2%
+environment  and forestry                                    25,197                                      252 3.8%
+employment and livelihoods                                    12,547                                      125 1.9%
+Social protection                                      6,398                                        64 1.0%
+Gender and Social Inclusion                                      1,086                                        11 0.2%

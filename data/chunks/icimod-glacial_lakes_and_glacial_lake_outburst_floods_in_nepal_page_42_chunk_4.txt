@@ -1,0 +1,30 @@
+moraine and lateral moraines, and the associated glacier 
+is in direct contact. All have expanded rapidly in the 
+recent past and there is considerable economic activity in 
+the valleys below. 
+Table	5.1:		List of potentially critical glacial lakes in Nepal 
+identified in the 2010 study and their priority 
+category
+S. No. Lake ID Number (2009) Lake Name Category
+1 kotak_gl_0009 Tsho	Rolpa I
+2 koaru_gl_0009 Lower	Barun I
+3 kodud_gl_0184 Imja	Tsho I
+4 kodud_gl_0036 Lumding I
+5 kodud_gl_0242 West	Chamjang I
+6 gamar_gl_0018 Thulagi	(Dona) I
+7 kotam_gl_0133 Nagma II
+8 kodud_gl_0241 Hungu II
+9 kodud_gl_0193 Tam 	Pokhari II
+10 kodud_gl_0229 Hungu II
+11 kotam_gl_0191* – III
+12 gakal_gl_0004* – III
+13 koaru_gl_0012* Barun III
+14 kodud_gl_0238* – III
+15 gabud_gl_0009 – III
+16 kodud_gl_0220 – III
+17 koaru_gl_0016* – III
+18 gakal_gl_0008 – III
+19 kotam_gl_0111 – III
+20 kodud_gl_0239 East	Hungu	2 III
+21 gakal_gl_0022 Kaligandaki III
+*Not	listed	as	potentially	dangerous	in	the	2001	inventory

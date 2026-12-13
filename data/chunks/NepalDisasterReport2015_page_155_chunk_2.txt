@@ -1,0 +1,22 @@
+gauging stations up to the time of forecast. 
+the model was used to prepare forecasts 
+with a lead-time of 72 hours every 12 
+hours.  From 14-16 August, when many 
+parts of Nepal experienced continuous 
+rainfall resulting in widespread flooding, the 
+performance of the flood outlook model was 
+evaluated. the performance of the model 
+for 12 hr and 24 hour for the 2014 monsoon 
+period from July through september are 
+presented in Figure 7. The coefficient of 
+determination (r2) for 12 hr forecast is 87% 
+and for 24 hr is 78%. the model results for the 
+Koshi basin in Chatara for a one day period 
+from 14–15 August are shown in Figure 8. 
+The flood outlook was found to perform well 
+in generating flow forecasts up to 24 hours in 
+advance. the initial conditions at the time of 
+forecast are updated; the forecasts improved 
+significantly for the first 24 hours, after which 
+the predictions deteriorate. these results 
+are based on a initial development of the

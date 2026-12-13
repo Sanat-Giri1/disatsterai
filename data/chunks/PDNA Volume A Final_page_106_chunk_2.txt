@@ -1,0 +1,17 @@
+h hotels and restaurants -18.23 7.38 5.50 6.77 6.60 3.98 1024
+I transport, storage and communications 8.37 8.10 7.65 8.29 7.88 5.23 5996
+J financial intermediation 3.82 3.47 -0.91 3.70 2.01 1.37 461
+k real estate, renting and business activities -4.89 2.97 5.19 3.64 4.86 0.77 7056
+l public administration and defense 36.85 3.67 5.53 5.04 5.76 5.76 0
+m education 21.05 5.58 5.92 4.81 6.47 4.97 1879
+N health and social work 7.38 6.43 4.48 4.50 9.82 10.04 -68
+o other community, social and personal service 
+activities -8.62 6.36 4.79 4.77 6.07 5.33 564
+  agriculture, forestry and fishing 3.08 4.63 1.10 2.87 2.25 1.87
+  Non-agriculture -1.06 4.53 5.01 6.31 5.66 3.58
+  Total GVA including FISIM 0.46 4.57 3.64 5.13 4.52 3.01
+financial Intermediation Services Indirectly 
+measured (fISIm) 10.66 3.50 0.72 7.10 3.05 2.23
+Gross domestic product  (Gdp) at basic prices 0.16 4.61 3.76 5.05 4.58 3.04 30711
+ 
+taxes less subsidies on products -0.47 6.68 8.16 8.88 9.34 6.66 5814

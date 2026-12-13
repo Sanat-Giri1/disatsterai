@@ -1,0 +1,8 @@
+Earthquake Response Team, British Geological Survey, Durham University, Chinese Academy of Sciences (CAS), 
+Indian Space Research Organisation (ISRO), and others. The team involved in mapping (64 authors from different 
+institutions listed in the main publication: Kargel et al. 2016) identified 4,312 landslides that were either directly 
+triggered by the Gorkha earthquake and aftershocks, were conditioned by them and soon triggered by other causes, 
+or had a high likelihood of having had such a relationship to the earthquakes (Figure 3 and Kargel et al. 2016). The 
+number of landslides, while large, was much less than that induced by other earthquakes of similar magnitude. The 
+location of the landslides is shown in Figure 3; 95% of them were in Nepal, with the remainder in adjoining areas of 
+Tibet Autonomous Region (TAR), China. It was not always possible to make a definitive identification of these mass

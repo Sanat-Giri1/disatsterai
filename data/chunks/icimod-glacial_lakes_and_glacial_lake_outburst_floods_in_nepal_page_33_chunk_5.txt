@@ -1,0 +1,31 @@
+599 lakes were mapped in the Koshi basin with a total area of 25.958 sq.km. 
+Legend
+Glacial lake
+Glacier
+Major	rivers
+Basin	boundary
+Nepal boundary
+Figure	4.2:		Location of glaciers and glacial lakes in Nepal
+Table	4.3:		Glacial lakes and their area in the river basins and sub-basins of Nepal 
+Basin Sub-basin Glacial lakes Mean area 
+(sq.km)
+Max area 
+(sq.km)
+Min area 
+(sq.km)
+Number % of total Area  
+(sq.km) 
+% of total
+Koshi
+Tamor 209 14.26 6.584 10.16 0.032 0.615 0.001
+Arun 81 5.53 3.284 5.07 0.041 1.122 0.002
+Dudh	Koshi 243 16.58 13.207 20.39 0.054 0.943 0.002
+Likhu 13 0.89 0.312 0.48 0.024 0.082 0.003
+Tama Koshi 24 1.64 2.156 3.33 0.090 1.452 0.003
+Sun	Koshi 17 1.16 0.306 0.47 0.018 0.061 0.004
+Indrawati 12 0.82 0.109 0.17 0.009 0.024 0.003
+Basin total 599 40.86 25.958 40.07 0.043 1.452 0.001
+Gandaki
+Trishuli 50 3.41 1.678 2.59 0.034 0.181 0.003
+Budhi	Gandaki 12 0.82 0.709 1.09 0.059 0.250 0.002
+Marsyangdi 22 1.50 5.158 7.96 0.234 3.322 0.003

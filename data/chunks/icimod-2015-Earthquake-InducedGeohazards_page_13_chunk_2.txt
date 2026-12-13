@@ -1,0 +1,9 @@
+of a rotational slump failure of valley bottom sediments; these are important because they commonly enter into and 
+sometimes block rivers, thus generating secondary landslide-dammed lake hazards.
+The landslides identified by the international volunteer group were in the form of point maps. To generate polygon 
+maps for impact assessment they were further digitized from Google and DigitalGlobe images and verified through 
+fieldwork. The distribution of the digitized landslides is shown in Figure 4. A total of 5,159 landslides were mapped 
+within the 17 districts (including landslides that existed prior to the earthquake). Earthquake-induced landslides 
+were widespread in the earthquake-affected districts with a greater number in Dhading, Gorkha, Rasuwa, and 
+Sindhupalchok (Figure 5). High resolution satellite data indicated that some landslides in Gorkha district were 
+associated with avalanches.

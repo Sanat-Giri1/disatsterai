@@ -1,0 +1,8 @@
+software. The parameters selected were based on the ‘Guidelines for the compilation of glacier inventory data from digital 
+sources’, which were reviewed by several members of the working and user groups of both the ESA GlobeGlacier and 
+Global Land Ice Measurements from Space (GLIMS) communities (Bajracharya et al. 2009). The glacier inventory for Nepal 
+is part of a larger inventory which is being prepared for publication.
+ 
+The 2001 inventory identified 3,252 glaciers in Nepal covering an area of 5,324 sq.km (Mool et al. 2001a). The new 
+inventory prepared using the Landsat 5 and 7 images mapped 3,808 glaciers with a total area of 4,212 sq.km (Table 4.1) 
+(Bajracharya et al. 2010, Bajracharya and Maharjan 2010).

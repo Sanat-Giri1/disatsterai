@@ -1,0 +1,12 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+14
+Vulnerability is usually the simplest part of the equation. It can be determined in two steps:
+1. Take a worst-case scenario of a lake outburst and determine the surface perimeter that would be affected below the 
+source.
+2. Compile the statistics for population and property located within the perimeter and calculate the dollar value, assuming 
+total loss. Usually the value of personal property contained within households and indirect costs are not included. 
+Nevertheless, these can be significant.
+It is acknowledged, of course, that human life is invaluable. Calculations of loss in monetary terms, however, usually include 
+an estimate of the property values (either actual or replacement value) and the number of lives.
+Problems in investigating risk for GLOFs in Nepal 
+In the present report we estimate the probability as well as the magnitude of potential GLOF events. This task is fraught

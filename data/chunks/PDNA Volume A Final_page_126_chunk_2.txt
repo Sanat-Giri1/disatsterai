@@ -1,0 +1,23 @@
+DOE Department on Education
+DOED  Department of Electricity Development 
+DoEnv  Department of Environment
+DoF  Department of Forest
+DoFE  Department of Foreign Employment
+DoHS   Department of Health Services
+DoI  Department of Industries
+DoI  Department of Irrigation
+DoLIDAR  Department of Local Infrastructure Development and Agriculture Roads
+DoLS  Department of Livestock Services
+DoR  Department of Roads
+DOTS  directly observed treatment, short-course
+DoWIDP   Department of Water Induced Disaster Prevention
+DP-Net  Disaster Preparedness Network
+DPR  Department of Plant Resources
+DRCN  District Road Core Network
+DRRMCC Post Disaster Recovery and Reconstruction Management Coordination Committee
+DRRT  Disaster Response and Rescue Teams
+DSCWM  Department of Soil Conservation and Watershed Management
+DTMP  District Transport Master Plan
+DTO  District Technical Office
+DUDBC  Department of Urban Development and Building Construction
+DUV  Direct Use Value

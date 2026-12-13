@@ -1,0 +1,91 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+68
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+68
+Figure	8.4:	Peak flood and flood height of the three lakes
+0						5				10				15			20			25				30				35			40				45				50				55			60				65			70				75			80				85				90			95			100
+Distance from lake outlet (km)
+7500
+7000
+6500
+6000
+5500
+5000
+4500
+4000
+3500
+3000
+2500
+2000
+1500
+1000
+Peak flood (cumecs)
+18
+16
+14
+12
+10
+8
+6
+4
+2
+0
+Flood height (m)
+b) Thulagi Lake
+Peak	flood
+Flood height
+Normal water flow
+0		 20		 40		 60	 80	 100
+Distance from lake outlet (km)
+6000
+5500
+5000
+4500
+4000
+3500
+3000
+2500
+2000
+1500
+1000
+500
+0
+Peak flood (cumecs)
+12
+10
+8
+6
+4
+2
+0
+Flood height (m)
+c)	Imja	Tsho
+Peak	flood
+Flood height
+Normal water flow
+0						5				10				15				20			25				30				35			40				45				50				55			60				65				70				75			80				85				90			95			100
+7500
+7000
+6500
+6000
+5500
+5000
+4500
+4000
+3500
+3000
+2500
+2000
+1500
+1000
+Peak flood (cumecs)
+16
+14
+12
+10
+8
+6
+4
+2
+0
+Flood height (m)

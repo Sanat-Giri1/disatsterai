@@ -1,0 +1,12 @@
+Socioeconomic parameters
+The socioeconomic parameters included the size of downstream settlements (small, <10 houses; medium, 10 to 50 houses; 
+and large, >50 houses), the number and type of bridges (wooden, suspension, motorable, and highway bridges), the 
+distance from hydropower projects (number and capacity of hydropower projects in megawatts), the area of agricultural land 
+in the path of a potential outburst, and any other important infrastructure or activities of economic value such as trekking trails, 
+community service centres such as schools and health centres, religious gathering sites, and camp sites. This information for 
+preliminary assessment was derived from topographic and thematic maps and other secondary sources.
+Priorities for further investigation
+The socioeconomic and physical parameters were 
+considered together and the critical lakes were 
+categorised into: 1) high priority lakes – requiring 
+extensive field investigation and mapping; 2) medium

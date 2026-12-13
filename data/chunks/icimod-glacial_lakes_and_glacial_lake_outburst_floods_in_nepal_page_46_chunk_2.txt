@@ -1,0 +1,15 @@
+channels, the lateral moraines, the lake shorelines, and 
+the glacier termini. Mapping was carried out using a 
+‘total station’ (Sokkia and Pentax), a levelling process 
+supported by a differential global positioning system 
+(dGPS) (Leica), and other GPS instruments. The survey 
+used additional benchmarks (BM) installed by different 
+groups during earlier mapping projects to ensure that the 
+resulting map was compatible with earlier maps of the 
+area. Both the existing and newly established benchmarks 
+were used to monitor vertical and horizontal changes in 
+the surface features of the moraines, the lake shoreline, the 
+position of the glacier terminus, and the surroundings over 
+a period of time. Leica dGPS equipment (Leica #SR20, 
+fixed and rover) had been used previously to tie benchmarks to WGS 1984 coordinates. Attempts were made to reconcile 
+field benchmark data with the national WGS 1984 data set (Tsho Rolpa and Thulagi). It is hoped that this will ensure that

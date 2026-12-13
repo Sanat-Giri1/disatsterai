@@ -1,0 +1,13 @@
+(515.0 ha) would be flooded along the course of the river, 38% would be agricultural land (169.8 ha), forests (68.6 ha), 
+grassland (4.2 ha), shrubland (37.4 ha), and barren land (38.1 ha). 
+An estimated 1132.8 ha would be exposed to a GLOF from Thulagi Lake: about 73% (821.3 ha) would be flooded along 
+the course of the river; 28% would be agricultural land (188.7 ha), forests (73.9 ha), grassland (33.3 ha), and barren land 
+(15.6 ha). 
+An estimated 1009 ha would be exposed to a GLOF from Imja Tsho: about 56% (567.0 ha) would be flooded along the 
+course of the river and 44% would be agricultural land (87.6 ha), forest (206.9 ha), grassland (54.1 ha), shrubland (24.1 
+ha), and barren land (35.8 ha).
+Table	8.2:		Land-cover types exposed to potential GLOF risks from the three lakes up to 100 km downstream 
+S. No. Land-cover type* Tsho Rolpa Thulagi Lake Imja Tsho
+Area (ha) % Area (ha) % Area (ha) %
+1 Agricultural	land 169.8 20.4 188.7 16.7 87.6 8.7
+2 Forest 68.6 8.2 73.9 6.5 206.9 20.5

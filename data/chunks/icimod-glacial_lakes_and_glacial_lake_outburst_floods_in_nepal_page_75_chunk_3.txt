@@ -1,0 +1,22 @@
+located at 7.97, 15.72, 29.18, 37.34, and 100.2 km 
+from the Imja Tsho outlet, can expect flood arrival times of 
+3.124, 3.39, 3.8, 4.2, and 7.44 hours, respectively. 
+Because of the wide crest width of Imja moraine dam, 
+breaching takes about three hours as obtained from the 
+NWS breach model; the data about the flood reaching 
+downstream corresponds to the time breaching commences. The highest amount of discharge recorded by the Department 
+of Hydrology and Meteorology, Nepal, at Busti near Nayapul is 2,130 cumecs. (gauge height 7.12 metres) on the 17th 
+August 1998. It is estimated that a discharge caused by a 20 m dam breach in Tsho Rolpa would be about 2,929 cumecs 
+just below Busti; which does not include sediment load or tributary flow data. 
+Figure	8.2:	Breach hydrograph of a potential breach
+0								0.5					1						1.5						2						2.5					3						3.5					4						4.5						5		
+6000
+5000
+4000
+3000
+2000
+1000
+0
+Discharge (cu.m/s)
+DISCHARGE�(Cu.m/s)Discharge (cu.m/s)
+c)	Imja	Tsho

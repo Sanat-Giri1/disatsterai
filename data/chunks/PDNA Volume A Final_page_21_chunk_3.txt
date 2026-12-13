@@ -1,0 +1,10 @@
+housing                                  327,762                                  3,278 49.0%
+health                                    14,690                                      147 2.2%
+Nutrition                                      5,036                                        50 0.8%
+education                                    39,706                                      397 5.9%
+Cultural heritage                                    20,553                                      206 3.1%
+Productive sectors                                  115,618                                  1,156 17.3%
+agriculture                                    15,561                                      156 2.3%
+Irrigation                                          467                                          5 0.1%
+Commerce                                    20,051                                      201 3.0%
+ Industry                                      7,357                                        74 1.1%

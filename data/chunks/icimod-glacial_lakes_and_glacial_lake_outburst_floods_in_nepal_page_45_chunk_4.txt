@@ -1,0 +1,6 @@
+Hydrometeorological data
+a. Measurements of discharge, flow velocity, and cross-sectional area
+b. Meteorological data such as air temperature, relative humidity, radiation, wind speed, and direction
+c. Electrical conductivity and temperature of the lake water
+d. Hydraulic characteristics such as the steepness of the river, channel geometry, roughness coefficient, and seepage 
+information.

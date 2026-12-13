@@ -1,0 +1,13 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+21
+Legend
+M(e)		 End-moraine	dammed	lake
+M(l)  Lateral moraine dammed lake
+M(lg)  Lateral moraine dammed lake with ice
+M(o)  Other moraine dammed lake
+I(s)	 Supra-glacial	lake
+E(c)		 Cirque	lake
+E(o)  Other glacial erosion lake
+O(l)		 Debris-dammed	lake
+O(o) Other lake fed by glacial melt
+Table	4.2:		Classification of glacial lakes: b. schematic diagram

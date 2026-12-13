@@ -1,0 +1,8 @@
+households affected 
+at the district level
+Dhading 2,982 42,469 7.0 73,851 4.0
+Dolakha 3,427 25,189 13.6 45,688 7.5
+Gorkha 4,340 37,183 11.7 66,506 6.5
+Rasuwa 1,135 7,357 15.4 9,778 11.6
+Sindhupalchok 11,991 42,804 28.0 66,688 18.0
+Total 23,875 155,002 15.1 262,511 9.1

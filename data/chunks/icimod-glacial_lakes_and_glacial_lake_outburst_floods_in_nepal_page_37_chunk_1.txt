@@ -1,0 +1,27 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+27
+Table	4.5:		 Comparison of number and area of glacial lakes between the 2001 and 2009* inventories  
+(after	Ives	et	al.	2010)
+Basin/ Sub-basin Lakes in 2001 inventory Lakes in 2009 inventory Comparison 2009/2001
+Number Area  
+(sq.km)
+Number Area  
+(sq.km)
+Number (%) Area (%)
+Koshi River Basin
+Tamor 356 7.32 209 6.57 -41.29 -10.22
+Arun	 109 2.53 81 3.28 -25.69 29.53
+Dudh	Koshi	 473 13.1 243 13.	19 -48.63 0.89
+Likhu 14 0.22 13 0.31 -7.14 40.78
+Tama Koshi 57 1.26 24 2.15 -57.89 71.07
+Sun	Koshi	 35 0.41 17 0.31 -51.43 -25.73
+Indrawati	 18 0.28 12 0.11 -33.33 -60.79
+Basin sub-total 1062 25.1 599 25.92 -43.60 3.30
+Gandaki River Basin
+Trishuli 117 2.03 50 1.68 -57.26 -17.44
+Budhi	Gandaki	 37 0.64 12 0.71 -67.57 10.78
+Marsyangdi	 78 6.28 22 5.16 -71.79 -17.90
+Seti	 10 0.26 6 0.11 -40.00 -56.54
+Kali Gandaki 96 3.29 26 1.88 -72.92 -42.86
+Basin sub-total 338 12.50 116 9.53 -65.68 -23.73
+Karnali River Basin

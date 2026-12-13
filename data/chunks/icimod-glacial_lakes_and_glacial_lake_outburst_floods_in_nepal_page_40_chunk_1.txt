@@ -1,0 +1,12 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+30
+Selection Process
+Primary selection
+The current mapping of glacial lakes in Nepal includes all those with an area greater than 0.001 sq.km. Those with an area 
+above 0.02 sq.km (559 in total) were considered large enough to cause damage downstream if they burst out; this potential 
+would be heightened if they are associated with a glacier. A total of 49 lakes were identified in this manner. These were 
+further evaluated as discussed below.
+Selection of critical lakes warranting further investigation
+Evaluation of the possibility of catastrophic drainage is based on the characteristics of a lake, its dam, associated glaciers, 
+and other topographic features (Mool et al. 2001a). The factors taken into account include the size; rate at which the lake 
+is expanding; position with respect to the associated glacier; height of the moraine dam; overtopping height (free board);

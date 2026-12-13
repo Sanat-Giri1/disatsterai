@@ -1,0 +1,30 @@
+District Affected 
+road 
+length  
+(km)
+Damaged due to 
+landslide  
+(m)
+Embankment 
+settlement  
+(m)
+Pavement 
+damage  
+(m)
+Retaining 
+structure 
+damage  
+(m)
+Drainage 
+damage 
+(m)
+Dolakha 101 3,150 4,800 4,700 2,350 4,300
+Gorkha 60 8,925 5,500 NA 580 NA
+Lalitpur 24 350 NA NA NA NA
+Nuwakot 95 675 NA 2,950 1,000 NA
+Rasuwa 71 610 2,250 1210 NA
+Sindhuli NA 300 300 1000 NA NA
+Sindhupalchok 105 18,950 24,000 22,600 22,200 23,650
+Total 456 32,960
+a b
+c

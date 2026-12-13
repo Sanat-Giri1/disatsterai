@@ -1,0 +1,9 @@
+8
+The Impact of Nepal’s 2015 Gorkha Earthquake-Induced Geohazards
+Figure 6: Earthquake-triggered landslides in the Dudh Koshi valley near Lukla  
+(west side of the river; location 27.666° N; 86.700° E)
+a) Oblique helicopter-borne photo acquired 27 Oct 2015. The scene width through the scene centre is about 700 m. The longest landslide 
+is around 350 m long. b) The landslides did not exist twenty weeks prior to the earthquake, as seen in a Google Earth (CNES/Astrium) 
+rendering of similar perspective from 6 Dec 2014. c) The three landslides that reached river level were all earthquake-related; one 
+originated from terrace deposits, and the other two from the nose of a bedrock ridge crest composed of paragneiss. Another landslide can 
+be seen in the distance (upper right). Peak ground acceleration (modelled) in this area was about 0.08 g, corresponding to weak shaking.

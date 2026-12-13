@@ -1,0 +1,8 @@
+placed restrictions on its value for detailed analysis. 
+Ideally, glacier information should be compiled from a single source over a narrow temporal range. This opportunity was 
+offered more closely when images became available from Landsat 5, 7 and Enhanced Thematic Mapper (TM/ETM+), since 
+these have a narrower temporal base (2005±3 years). These images were used to prepare a new inventory, which therefore 
+provides a more accurate base for analysis. Furthermore, the new mapping process was undertaken by applying a semi-
+automated approach using the ‘eCognition’ (Definiens Development-object base) and ‘ERDAS Imagine’ (pixel base) remote-
+sensing software to delineate glacier boundaries. Post-processing database management was carried out using ArcGIS 
+software. The parameters selected were based on the ‘Guidelines for the compilation of glacier inventory data from digital

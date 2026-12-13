@@ -1,0 +1,11 @@
+PGCIL  Power Grid Corporation of India Ltd
+PHCC   Primary Health Care Centers
+PLHIV  People Living with HIV
+PLWDs  People Living With Disabilities
+PMUs  Project Management Units
+PoE  Panel of Experts
+PPA  Production Per Annum 
+PPA  Public Procurement Act
+PPC  Pre-Primary Classes
+PPM  Part Per Million
+PRSP  Poverty Reduction Strategy Paper

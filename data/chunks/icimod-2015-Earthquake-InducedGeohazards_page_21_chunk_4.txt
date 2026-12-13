@@ -1,0 +1,23 @@
+Nuwakot Sindhupalchok
+Kavre
+Bhaktapur
+Kathmandu Dolakha
+Ramechhap
+Solukhumbu
+OkhaldhungaSindhuli
+Lalitpur
+Figure 9: Earthquake-induced landslides that affected infrastructure in the study districts 
+Table 7: Number of landslides affecting infrastructure
+District No. of landslides 
+Chitwan 5
+Dhading 8
+Dolakha 54
+Gorkha 200
+Kathmandu 5
+Lalitpur 8
+Lamjung 33
+Nuwakot 14
+Rasuwa 35
+Sindhupalchok 90
+Tanahun 12
+Total 464

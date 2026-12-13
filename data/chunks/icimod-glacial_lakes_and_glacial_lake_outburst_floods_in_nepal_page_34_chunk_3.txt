@@ -1,0 +1,8 @@
+I(s)	=	supra	lake,	E	=	erosion	lake,	M(o)	=	other	moraine,	M(e)	=	end	moraine,	M(l)	=	lateral	moraine,	M(lg)	=	lateral	moraine	with	glacier,	 
+O	=	other	glacial	lake
+Figure 4.3 and Table 4.4 show the cumulative distribution of glacial lakes according to their type, number, and area. The 
+majority of lakes are moraine-dammed (975 lakes occupying 72% of the total lake area); supra-glacial lakes, mostly small 
+with an average size of 0.009 sq.km, represent only 1.5 % of the total glacial lake area; erosion lakes represent 17% of the 
+total lake area; and other glacial lakes 9.5%. 
+ 
+25

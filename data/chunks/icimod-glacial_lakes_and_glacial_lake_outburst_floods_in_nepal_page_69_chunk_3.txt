@@ -1,0 +1,32 @@
+Lake Height 
+(m)
+Free 
+board 
+(m)
+Width 
+(m)
+Length 
+(km)
+Area  
+(sq.
+km)
+Storage 
+volume 
+(x106 cu.m)
+Average 
+depth  
+(m)
+Maximum  
+depth  
+(m)
+Length 
+(m)
+Area 
+(sq.km)
+Volume 
+x106 cu.m
+Imja	Tsho 31 10 567 2.03 1.01 35.5 35.1 96.5 42-47 0.0266 0.50
+Tsho	Rolpa 216 5 50 3.45 1.54 85.94 56.4 133.5 17-20 0.0129 0.26
+Thulagi Lake 67 15 340 2.54 0.94 35.37 37.4 79.5 35-41 0.0115 0.53
+Note: 1	Expansion	rate	per	year’	denotes	values	for	Imja	Tsho	between	1992	(Yamada	1992)	and	2009	(present	study),	for	Tsho	Rolpa	between	1993/94		
+(WECS	1993,	1994)	and	2009	(present	study),	and	for	Thulagi	Lake	between	1995	(WECS	1995c)	and	2009	(present	study)

@@ -1,0 +1,70 @@
+NepAl DisAster report 201562 NepAl DisAster report 2015 63
+Figure 25 shows the trend of human casualties due to fires from the year 2000 to 2014. 
+the years 2000, 2005, 2009, 2010, 2011, 2012 and 2013 encountered more human life 
+losses due to fires than in other years. It is to be noted here that no year is immune to 
+casualties from fires. 
+Figure 26 shows the trend of human casualties due to hailstones from the year 2000 to 
+2014. in the years 2006, 2007, 2008 and 2011 hailstone caused more human life losses 
+than in other years. 
+Source: Ministry of Home Affairs
+Figure 25
+Human Deaths Due to Fire (2000-2014)
+ 
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+2000
+2001
+2002
+2003
+2004
+2005
+2006
+2007
+2008
+2009
+2010
+2011
+2012
+2013
+2014
+Fire Linear (Fire)
+Source: Ministry of Home Affairs
+Figure 26
+Human Deaths Due to Hailstone (2000-2014)
+ 
+0
+2
+4
+6
+8
+10
+12
+14
+16
+18
+20
+2000
+2001
+2002
+2003
+2004
+2005
+2006
+2007
+2008
+2009
+2010
+2011
+2012
+2013
+2014
+Hails-tone Linear (Hails-tone)
+NepAl DisAster report 201562

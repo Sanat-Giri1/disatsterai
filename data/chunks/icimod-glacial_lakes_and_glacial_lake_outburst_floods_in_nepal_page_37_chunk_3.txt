@@ -1,0 +1,9 @@
+Changes Over Time 
+The inconsistency between the data sources in the inventory of 2001 and the present study presents a problem in obtaining 
+a meaningful comparison as the two inventories are not strictly equivalent. Nevertheless, an attempt was made to identify 
+the main differences (Table 4.5). The total number of lakes decreased from 2,323 to 1,466, a reduction of 37%. The total 
+area also decreased from 75.6 to 64.8 sq.km, or 14%, whereas the average lake area increased from 0.033 sq.km to 
+0.044 sq.km, or 33%. The differences are to some extent the result of the use of different sources of data and different 
+methodologies. Nonetheless, some of the changes identified do appear to be the result of very small supra-glacial lakes 
+(2001) coalescing to form fewer but larger lakes. At the same time, some smaller lakes identified in the 2001 study have 
+now totally disappeared. The changes indicate that the situation may be evolving rapidly. It confirms the need for periodically

@@ -1,0 +1,8 @@
+six-month period starting immediately after the earthquake and continuing to October 2015. 
+  In the first, a team from the Nepal Landslide Society identified those landslides impacting major infrastructure in 
+17 districts using satellite images (digitization from Google and DigitalGlobe images) and verification through 
+fieldwork. The 17 districts included all those identified as severely hit, crisis hit, or hit with heavy losses by the 
+Nepal Government (Figure 2) with the exception of the two districts of Makwanpur and Khotang where no 
+landslides were identified.
+  The second study focused on the socioeconomic impacts of landslides and debris flows. A team from the 
+Geographic Information System and Integrated Development Centre (GISIDC) visited the district headquarters

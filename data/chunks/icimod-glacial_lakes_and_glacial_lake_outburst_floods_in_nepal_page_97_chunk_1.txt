@@ -1,0 +1,21 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+87
+approach. The process must be developed such that there will be a feedback mechanism from one component to another. 
+The integrated approach is illustrated with the help of a diagram (Figure 11.2) showing interlinkages and feedback 
+mechanisms between and among all the components.  
+The GLOF Risk Management Plan should be embedded in the National Disaster Management Plan in accordance with the 
+various disaster-specific guidelines laid down by the Ministry of Home Affairs/Government of Nepal and should incorporate 
+the disaster management plans prepared by the central ministries and /or departments and district authorities for other 
+disasters.
+GLOF hazard
+assessment
+GLOF vulnerability  
+assessment
+GLOF risk 
+assessment
+Preparedness
+Early	warning
+Risk	prevention Risk	mitigation
+MONITORING
+Figure	11.2:		Interlinkages and feedback processes between and among the components of 
+GLOF risk management

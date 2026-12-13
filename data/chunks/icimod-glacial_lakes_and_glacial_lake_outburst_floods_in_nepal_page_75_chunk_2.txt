@@ -1,0 +1,19 @@
+for all three lakes. The potential flood stage, flood wave 
+travel time, time to peak flood stage, and corresponding 
+water surface elevations in downstream areas were 
+calculated. The maximum flow, time to reach maximum 
+flow, and high flood depth at various locations are given 
+in Figures 8.3a, b, c for Tsho Rolpa, Thulagi Lake, and 
+Imja Tsho respectively. 
+Beding, Suri Dovan, Lamatar, Khimti, and Rajgaun located 
+at 9.6, 40.8, 75.5, 82, and 99.7 km from the Tsho 
+Rolpa outlet, can expect flood arrival times of 0.79, 
+1.48, 2.76, 3.83, and 5.76 hours, respectively.
+             
+Dharapani, Tal, and Nayabasti located at 13.5, 19.2, 
+and 94.1 km from Thulagi Lake outlet, can expect flood 
+arrival times of 0.99, 1.17, and 5.40 hours, respectively.
+Dingboche, Pangboche, Benkar, Ghat, and Rabuwa 
+located at 7.97, 15.72, 29.18, 37.34, and 100.2 km 
+from the Imja Tsho outlet, can expect flood arrival times of 
+3.124, 3.39, 3.8, 4.2, and 7.44 hours, respectively.

@@ -1,0 +1,10 @@
+subsector Disaster effects (nPr million) share of  Disaster effects
+Damage Loss Total Private Public
+homes destroyed 258,442 - 258,442 258,442 -
+homes damaged 24,598 - 24,598 24,598 -
+household goods 16,382 - 16,382 16,382 -
+real-estate sector 4,210 20,000 24,210 24,210 -
+demolition and removal of debris - 9,941 9,941 9,941 -
+transitional sheltering costs - 14,968 14,968 14,968 -
+rental losses - 1,999 1,999 1,999 -
+Total 303,632 46,908 350,540 350,540 0

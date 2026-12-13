@@ -1,0 +1,14 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+42 Figure	7.4:		Bathymetric and topographic map of Imja Tsho showing the longitudinal profile and cross-section along the deepest point 
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+Legend
+ BM_points
+ Lateral moraine
+	 Shoreline
+ EM	complex
+	 Lake	shoreline	1992
+	 Lake	shoreline	1997
+	 Lake	shoreline	2002
+	 Lake	shoreline	2009
+	 Lake	contour	(10m)	2009
+	 Major	contour

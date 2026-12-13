@@ -1,0 +1,9 @@
+data source was used to detect the boundaries of glacial lakes and to help classify them. Google Earth satellite images were 
+used to verify the glacial lake inventory data. A combination of open source remote sensing and GIS software packages, 
+such as Google Earth, Quantum GIS, Integrated Land and Water Information System (ILWIS), Postgre/ PostGIS, and Python, 
+were used to edit, manage, and analyse the data.
+Both information on lakes, and supporting information related to possible impact on the downstream areas, can also be 
+obtained using high resolution images like IKONOS, QuickBird, or OrbView as shown by other authors (Kääb et al. 2005).
+Detection of glacial lakes
+Detection of glacial lakes using multispectral imagery involves discriminating between water and other types of surface. 
+Delineation of surface water can be achieved using spectral reflectance differences. Water strongly absorbs light in the near-

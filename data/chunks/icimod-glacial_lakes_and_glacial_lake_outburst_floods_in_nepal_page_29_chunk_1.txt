@@ -1,0 +1,12 @@
+Glacial Lakes and Glacial Lake Outburst Floods in Nepal
+19
+Mapping Glacial Lakes
+For the inventory, glacial lakes were defined as all lakes in a river basin that lie above 3,500 m, are greater than 1000 
+sq.m in area, and are fed by glacial melt. The altitude was selected as representing the approximate lower limit of glacial 
+moraine accumulations in Nepal. Glacial lakes may also exist beneath or within glaciers, but these are not usually visible on 
+aerial images and so cannot be mapped. Thus such lakes were not included.
+Classification of lakes
+The glacial lakes were classified broadly into moraine-dammed, ice-dammed, erosion, and other lakes. The detailed 
+classification is summarised in Table 4.2. Some of the more common types of lake in Nepal are described in the following.
+Moraine-dammed lakes
+As a glacier tongue thins and retreats, meltwater can become trapped in the trough between the glacier terminus and its end
